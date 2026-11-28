@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.52"
+      "softwareVersion": "1.0.54"
     }
   ]
 }
@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Reference</p>
       <h1>Updates and channels</h1>
       <p class="docs-lead">How A9 Voice keeps itself current, the difference between Stable and Dev, and how to check for or install an update yourself.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.26</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.55</p>
       <p>A9 Voice looks for updates in the background, downloads them, checks that they are genuine and installs them when it is safe to. You do not have to do anything, but you can check by hand, choose how early you get new builds, and decide when the app restarts.</p>
 <h2 id="stable-and-dev">Stable and Dev<a class="anchor" href="#stable-and-dev" aria-label="Link to Stable and Dev">#</a></h2>
 <p>There are two channels. A channel is just a stream of builds you follow.</p>
@@ -149,7 +149,7 @@
 <li>Scroll to the <strong>Updates</strong> card, to the row called <strong>Channel</strong>.</li>
 <li>Pick <strong>Stable</strong> or <strong>Dev</strong>. A9 Voice checks for updates on that channel straight away.</li>
 </ol>
-<p><figure class="shot"><img src="/img/docs/updates-and-channels-card-1x.webp" srcset="/img/docs/updates-and-channels-card-1x.webp 1x, /img/docs/updates-and-channels-card.webp 2x" width="818" height="227" alt="The Updates card: 1 the version and Check now, 2 the channel, 3 the automatic restart switch." loading="lazy" decoding="async"></figure></p>
+<p><figure class="shot"><img src="/img/docs/updates-and-channels-card-1x.webp" srcset="/img/docs/updates-and-channels-card-1x.webp 1x, /img/docs/updates-and-channels-card.webp 2x" width="818" height="312" alt="The Updates card: 1 the version and Check now, 2 what's new in it, 3 the channel, 4 the automatic restart switch." loading="lazy" decoding="async"></figure></p>
 <p>The version line at the bottom of the sidebar also shows which channel you are on: a small <strong>Dev</strong> tag appears next to the version when you follow Dev, and nothing appears on Stable. Click the version to jump to this card.</p>
 <p><figure class="shot"><img src="/img/docs/updates-and-channels-sidebar-dev-1x.webp" srcset="/img/docs/updates-and-channels-sidebar-dev-1x.webp 1x, /img/docs/updates-and-channels-sidebar-dev.webp 2x" width="223" height="50" alt="The bottom of the sidebar on Dev: the version with a Dev tag and the Check for updates link." loading="lazy" decoding="async"></figure></p>
 <h3 id="going-back-to-stable">Going back to Stable<a class="anchor" href="#going-back-to-stable" aria-label="Link to Going back to Stable">#</a></h3>
@@ -160,13 +160,13 @@
 <li><strong>The check.</strong> A9 Voice asks a9voice.com and the project&#39;s release files on GitHub, all at once, for the newest build on your channel. It takes the newest build any of them offers, and prefers a9voice.com when they offer the same one. If one place is down, the others still count. The request to a9voice.com carries the anonymous count (a random ID, the version, the channel, your Windows version) unless you turned it off in <strong>Settings › Privacy</strong>; GitHub never gets it. See <a href="/docs/privacy/">Anonymous usage counts</a>.</li>
 <li><strong>The download.</strong> The update downloads in the background while you keep working. The sidebar shows <strong>Downloading</strong> with a small progress bar.</li>
 <li><strong>The check of the download.</strong> Every update is signed. A9 Voice checks the signature against a key built into the app before it keeps the file. If the signature does not match, the update is thrown away and you see &quot;The update failed its signature check and was not installed&quot;.</li>
-<li><strong>Ready.</strong> The sidebar shows <strong>Restart to update</strong>, and the Updates card shows a banner, &quot;Update ready&quot;, with a <strong>Restart A9 Voice</strong> button. The tray menu item changes to &quot;Update ready — Restart A9 Voice&quot;.</li>
+<li><strong>Ready.</strong> The sidebar shows <strong>Restart to update</strong>, and the Updates card shows a banner, &quot;Update ready&quot;, with a <strong>Restart A9 Voice</strong> button and <strong>What&#39;s new</strong>, which opens the <a href="/changelog/">Changelog</a> at the new version. The tray menu item changes to &quot;Update ready — Restart A9 Voice&quot;.</li>
 <li><strong>The restart.</strong> When you press the button, A9 Voice installs and starts again. Nothing you have recorded or typed is lost.</li>
 </ol>
 <p>Before the installer starts, A9 Voice lets go of the microphone, the speakers, its shortcuts and its windows one at a time, so it leaves quickly. The installer then gives the old copy up to 10 seconds to close on its own, ends it if it is still there, and waits a few seconds more before it gives up with a message instead of an error. If an update did not finish, the next start of A9 Voice says so and tries once more when you are not dictating or recording.</p>
 <p><figure class="shot"><img src="/img/docs/updates-and-channels-sidebar-downloading-1x.webp" srcset="/img/docs/updates-and-channels-sidebar-downloading-1x.webp 1x, /img/docs/updates-and-channels-sidebar-downloading.webp 2x" width="223" height="84" alt="The sidebar while an update is downloading, with a progress bar." loading="lazy" decoding="async"></figure></p>
 <p><figure class="shot"><img src="/img/docs/updates-and-channels-sidebar-ready-1x.webp" srcset="/img/docs/updates-and-channels-sidebar-ready-1x.webp 1x, /img/docs/updates-and-channels-sidebar-ready.webp 2x" width="223" height="82" alt="The sidebar when the update is ready: a Restart to update button." loading="lazy" decoding="async"></figure></p>
-<p><figure class="shot"><img src="/img/docs/updates-and-channels-banner-1x.webp" srcset="/img/docs/updates-and-channels-banner-1x.webp 1x, /img/docs/updates-and-channels-banner.webp 2x" width="814" height="95" alt="The Updates card banner when an update is ready, with the Restart A9 Voice button." loading="lazy" decoding="async"></figure></p>
+<p><figure class="shot"><img src="/img/docs/updates-and-channels-banner-1x.webp" srcset="/img/docs/updates-and-channels-banner-1x.webp 1x, /img/docs/updates-and-channels-banner.webp 2x" width="814" height="95" alt="The Updates card banner when an update is ready, with What's new and the Restart A9 Voice button." loading="lazy" decoding="async"></figure></p>
 <p>The installer runs for your Windows user only. It does not ask for administrator rights and does not show a Windows permission (UAC) prompt, and your settings, history, notes and keys stay where they are. After an update the app comes back quietly in the tray, without opening its window, when <strong>Start minimized</strong> (Settings › General) is on.</p>
 <h2 id="the-sidebar-version-line">The sidebar version line<a class="anchor" href="#the-sidebar-version-line" aria-label="Link to The sidebar version line">#</a></h2>
 <p>The bottom of the sidebar shows your version, for example <strong>v0.6.0</strong>, and one of these:</p>
@@ -190,6 +190,7 @@
 <p>The card is on Settings › General, under the General options and above the About card.</p>
 <ul>
 <li><strong>This version</strong> shows the version you run and the last check: &quot;Checking…&quot;, &quot;You&#39;re up to date&quot;, &quot;Downloading&quot;, an error message, or when it last checked (&quot;Last checked 12 minutes ago&quot;). <strong>Check now</strong> checks right away.</li>
+<li><strong>What&#39;s new</strong> shows what changed in the version you run. <strong>More</strong> shows the rest of it, and <strong>Release notes</strong> opens the <a href="/changelog/">Changelog</a> on a9voice.com at that version.</li>
 <li><strong>Channel</strong> is the Dev / Stable choice described above.</li>
 <li><strong>Restart automatically when idle</strong> is the switch described above.</li>
 </ul>
@@ -197,7 +198,7 @@
 <h2 id="the-microsoft-store-copy">The Microsoft Store copy<a class="anchor" href="#the-microsoft-store-copy" aria-label="Link to The Microsoft Store copy">#</a></h2>
 <p>If you installed A9 Voice from the Microsoft Store, the Store updates it, and A9 Voice does not look for updates itself.</p>
 <ul>
-<li><strong>Settings › General › Updates</strong> shows your version and &quot;Updates come from the Microsoft Store.&quot; There is no channel, no <strong>Check now</strong> and no <strong>Restart automatically when idle</strong>, and the sidebar has no <strong>Check for updates</strong> link. To check by hand, open the Microsoft Store, then <strong>Library</strong>, then <strong>Get updates</strong>.</li>
+<li><strong>Settings › General › Updates</strong> shows your version, &quot;Updates come from the Microsoft Store.&quot; and <strong>What&#39;s new</strong> with its <strong>Release notes</strong> button. There is no channel, no <strong>Check now</strong> and no <strong>Restart automatically when idle</strong>, and the sidebar has no <strong>Check for updates</strong> link. To check by hand, open the Microsoft Store, then <strong>Library</strong>, then <strong>Get updates</strong>.</li>
 <li><strong>Start with Windows</strong> uses the startup setting Windows keeps for apps. If you turned A9 Voice off in Task Manager (Startup apps) or in Settings › Apps › Startup, the switch in A9 Voice cannot turn it back on, and says so under the switch. Turn it on there.</li>
 <li><strong>Your files are separate.</strong> A Store copy keeps its settings, notes and downloaded speech models in a private folder that belongs to the package, under <code>%LOCALAPPDATA%\Packages</code>. It does not read the folders of a copy installed from a9voice.com, and the other way round. Your API keys are in Windows Credential Manager, which both copies use. Removing the Store copy removes the files in its private folder, so export what you want to keep first (Settings › Notes › Storage, and <a href="/docs/templates-and-export/#moving-your-notes-to-a-new-pc">Moving your notes to a new PC</a>). <strong>Show in folder</strong> and <strong>Open the logs folder</strong> open the folder where the files really are.</li>
 <li><strong>Both installed.</strong> If A9 Voice finds a copy from a9voice.com on the PC too, it says &quot;A9 Voice is also installed from a9voice.com. Keep one; they don&#39;t share notes.&quot; once, at the top of the window. It removes nothing and moves nothing.</li>
@@ -217,7 +218,7 @@
 <li><strong>&quot;No release on the dev channel yet&quot; (or stable).</strong> The channel has no build published yet. Switch channel or check again later.</li>
 <li><strong>&quot;The update failed its signature check and was not installed&quot;.</strong> The download did not match what the project signed, so A9 Voice refused it. Check again; if it keeps happening, see <a href="/docs/troubleshooting/">Troubleshooting</a>.</li>
 <li><strong>&quot;The update to 0.6.9 didn&#39;t finish.&quot;</strong> You pressed <strong>Restart to update</strong> (or A9 Voice restarted itself when idle), but the installer never replaced the app, so this is still the old version. A9 Voice shows this once when it starts, and tries the update again by itself when you are not dictating or recording, once per start. You can also press <strong>Restart to update</strong> when it shows. If it keeps happening, restart the PC and update again, then see <a href="/docs/troubleshooting/#an-update-did-not-finish">Troubleshooting</a>.</li>
-<li><strong>&quot;The update didn&#39;t install. You can try again now or install it from the download page.&quot;</strong> The same update failed twice in one day, so A9 Voice stopped trying by itself until tomorrow. The note appears at the top of every page and on the Updates card. <strong>Try again</strong> installs it now (still never while you are dictating or recording); <strong>Download page</strong> opens the page for your channel, where you can install by hand. A newer version is not held back by this.</li>
+<li><strong>&quot;The update didn&#39;t install. You can try again now or install it from the download page.&quot;</strong> The same update failed twice in one day, so A9 Voice stopped trying by itself until tomorrow. The note appears at the top of every page (where <strong>What&#39;s new</strong> opens the notes for that version) and on the Updates card. <strong>Try again</strong> installs it now (still never while you are dictating or recording); <strong>Download page</strong> opens the page for your channel, where you can install by hand. A newer version is not held back by this.</li>
 <li><strong>&quot;A9 Voice is still closing. Restart your PC to finish the update; A9 Voice will update itself next time it starts.&quot;</strong> The installer could not end the running copy of A9 Voice, even after waiting and trying to force it. Nothing was changed: the version you had still works. Restart the PC; the update installs by itself the next time A9 Voice starts.</li>
 <li><strong>The version line says &quot;Couldn&#39;t check&quot;.</strong> The check could not finish. Press <strong>Check for updates</strong> again in a minute.</li>
 </ul>
@@ -246,7 +247,7 @@
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.52</a>
+        <a class="sf-ver" href="/changelog/">v1.0.54</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>

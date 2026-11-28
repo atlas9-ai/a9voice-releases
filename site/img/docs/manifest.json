@@ -600,8 +600,8 @@
   "h": 760
  },
  "settings-reference-updates": {
-  "w": 814,
-  "h": 219
+  "w": 662,
+  "h": 320
  },
  "settings-reference-usage-and-cost": {
   "w": 1032,
@@ -821,7 +821,7 @@
  },
  "updates-and-channels-card": {
   "w": 818,
-  "h": 227
+  "h": 312
  },
  "updates-and-channels-sidebar-dev": {
   "w": 223,
