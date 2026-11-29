@@ -1,13 +1,13 @@
 {
-  "version": "1.0.54",
-  "notes": "- Live transcript prices updated: Deepgram's current promotional rate and AssemblyAI's included key terms, so Usage and Savings match what you're billed.\n- **Usage & cost › Prices** says that Deepgram's live price is a promotion, with its regular rate. A live price you had saved that only repeated an old shipped number is cleared; a price you changed stays.",
-  "pub_date": "2026-11-28T16:38:34Z",
+  "version": "1.0.55",
+  "notes": "- Settings › Updates shows what's new in your version, with a link to the full release notes.\n- When an update is ready, **What's new** beside **Restart A9 Voice** opens the notes for the new version.",
+  "pub_date": "2026-11-28T19:27:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcExyRjhOU0ZEOUFYWEpyVXNpdk40NVFLcU1MM1NyeFlpUmxnekJXK0xVOThwckVwMjNPeGJDVVU5eldYUlNEVHRCRFl2Mm1mR0RwSEdXNDZtYjF0d2dZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODgzNTEzCWZpbGU6QTkgVm9pY2VfMS4wLjU0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNTQKTmpkOUo0TUtEMU1yZnR6elBxa282VE9QRFY0U0QwZFZEZFMweEZPa3IxUGxldFp5WUx6SVVMSWtVeXV5eDhqN2xmM0RSZW1uZFRxTndSd2NxekxqQ1E9PQo=",
-      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.54/A9Voice_1.0.54_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcExXNUxzdnJEMjQ1NWx4TnJKaTFQYzROVHRSMENRN0hxZ29nSmp4QVVveXVMZk0zb2tXRnZQN3JUaS9IaE5ZVjZGeEZtSWk1dTI3d3EzS2ROb2hmaWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNjMyCWZpbGU6QTkgVm9pY2VfMS4wLjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNTUKSjE5YWQrVXR4RmloNTZsU1dRVFJpTmF1SExWYnh1V3hJU1EwdTNxY0JWUU1ZQ1FOVXE2UVJNR3JtU01TUmNEVmtFR3NsWVBnOGtTSDVZMFdSZUl4QUE9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.55/A9Voice_1.0.55_x64-setup.exe"
     }
   },
-  "installer_sha256": "69d97632277eedefb9a26157fa379b3a3c70c48ca809c44a77c31f1411f141a5",
-  "installer_size": 13620616
+  "installer_sha256": "85b37c7bffd367a5b0e17f73da566bf2ade13f85d8e5a80e1ddc5604f9a9bbe2",
+  "installer_size": 13623152
 }
