@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.55"
+      "softwareVersion": "1.0.56"
     }
   ]
 }
@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Reference</p>
       <h1>Troubleshooting and FAQ</h1>
       <p class="docs-lead">Fixes for the things that go wrong most often, how to copy the diagnostics that help someone find the cause, and short answers to common questions.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.35</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.57</p>
       <p>Find the symptom, read the cause, try the fix. Each entry links to the page with the full story. If none of them helps, <a href="#reporting-a-problem">report the problem from inside the app</a>.</p>
 <h2 id="dictation">Dictation<a class="anchor" href="#dictation" aria-label="Link to Dictation">#</a></h2>
 <h3 id="i-hear-no-tone-when-i-start-dictating">I hear no tone when I start dictating<a class="anchor" href="#i-hear-no-tone-when-i-start-dictating" aria-label="Link to I hear no tone when I start dictating">#</a></h3>
@@ -264,7 +264,7 @@
 <h2 id="updates">Updates<a class="anchor" href="#updates" aria-label="Link to Updates">#</a></h2>
 <h3 id="an-update-did-not-finish">An update did not finish<a class="anchor" href="#an-update-did-not-finish" aria-label="Link to An update did not finish">#</a></h3>
 <p>You pressed <strong>Restart to update</strong>, or A9 Voice restarted itself, and afterwards the version is still the old one. When it starts, A9 Voice says &quot;The update to X didn&#39;t finish. A9 Voice will try again when you&#39;re not dictating or recording.&quot; and tries once more by itself, once for each time it starts.</p>
-<p>After two failures of the same version in one day, A9 Voice stops trying by itself until tomorrow and shows &quot;The update didn&#39;t install. You can try again now or install it from the download page.&quot; Press <strong>Try again</strong>, or open the <strong>Download page</strong> and install by hand.</p>
+<p>After two failures of the same version in one day, A9 Voice stops trying by itself until tomorrow and shows &quot;The update didn&#39;t install. You can try again now or install it from the download page.&quot; Press <strong>Try again</strong>, or open the <strong>Download page</strong> and install by hand (on the Dev channel it opens that Dev version&#39;s page on GitHub).</p>
 <p>If it keeps failing, restart the PC and open A9 Voice again; it picks the update up on its own. A9 Voice does not stay closed when an update is interrupted: it starts again within a couple of minutes (see <a href="/docs/updates-and-channels/#if-an-update-is-interrupted">If an update is interrupted</a>). The installer adds each run to <code>installer.log</code> in the logs folder (<strong>Settings › General › About › Open logs folder</strong>), with a header line per run (<code>=== Setup 1.0.11 started …</code>) and how it ended; the last 200 KB or so is kept. A9 Voice&#39;s own log, <code>a9voice.log</code> (<code>scribe.log</code> before 1.0.4), has lines starting &quot;update hand-off&quot;, &quot;installer started in … ms&quot; and &quot;relaunch guard&quot;. Copy them into a report with the <a href="#copy-diagnostics">diagnostics</a>. See <a href="/docs/updates-and-channels/#if-something-goes-wrong">Updates and channels</a>.</p>
 <h3 id="a9-voice-was-closed-after-a-restart-that-did-not-finish">A9 Voice was closed after a restart that did not finish<a class="anchor" href="#a9-voice-was-closed-after-a-restart-that-did-not-finish" aria-label="Link to A9 Voice was closed after a restart that did not finish">#</a></h3>
 <p>You pressed Restart, Windows closed your apps, and then the restart did not complete (a dialog, a stuck update, a cancel). Apps that were running should come back on their own. A9 Voice now does: when Windows closes it for a restart or shutdown, it sets a one-time reminder in your Windows Task Scheduler for two minutes later. If the PC really restarts, <strong>Start with Windows</strong> opens A9 Voice at sign-in and removes the reminder. If the restart was called off or never finished, the reminder opens A9 Voice again in the tray, with no window. If <strong>Start with Windows</strong> is off, a restart that was called off still brings it back, because it was running; a restart that happens does not open it.</p>
@@ -364,7 +364,7 @@
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.55</a>
+        <a class="sf-ver" href="/changelog/">v1.0.56</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>

@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.55"
+      "softwareVersion": "1.0.56"
     }
   ]
 }
@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Reference</p>
       <h1>Updates and channels</h1>
       <p class="docs-lead">How A9 Voice keeps itself current, the difference between Stable and Dev, and how to check for or install an update yourself.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.55</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.57</p>
       <p>A9 Voice looks for updates in the background, downloads them, checks that they are genuine and installs them when it is safe to. You do not have to do anything, but you can check by hand, choose how early you get new builds, and decide when the app restarts.</p>
 <h2 id="stable-and-dev">Stable and Dev<a class="anchor" href="#stable-and-dev" aria-label="Link to Stable and Dev">#</a></h2>
 <p>There are two channels. A channel is just a stream of builds you follow.</p>
@@ -142,7 +142,7 @@
 <li><strong>Stable</strong> is the default for a new download. It gets a build once that build has proven reliable.</li>
 <li><strong>Dev</strong> gets every new build first. You see new features sooner, and you may meet a rough edge before Stable does.</li>
 </ul>
-<p>Choose Stable unless you want to try new things early. A build reaches Stable only after it has been tried on Dev. The <a href="/changelog/">Changelog</a> lists what changed in each version.</p>
+<p>Choose Stable unless you want to try new things early. A build reaches Stable only after it has been tried on Dev. Every download from a9voice.com is the Stable build; Dev builds reach you only through this setting, and on GitHub they are marked Pre-release. The <a href="/changelog/">Changelog</a> lists what changed in each version.</p>
 <h3 id="switch-channel">Switch channel<a class="anchor" href="#switch-channel" aria-label="Link to Switch channel">#</a></h3>
 <ol>
 <li>Open <strong>Settings</strong> from the sidebar, then <strong>General</strong>.</li>
@@ -218,7 +218,7 @@
 <li><strong>&quot;No release on the dev channel yet&quot; (or stable).</strong> The channel has no build published yet. Switch channel or check again later.</li>
 <li><strong>&quot;The update failed its signature check and was not installed&quot;.</strong> The download did not match what the project signed, so A9 Voice refused it. Check again; if it keeps happening, see <a href="/docs/troubleshooting/">Troubleshooting</a>.</li>
 <li><strong>&quot;The update to 0.6.9 didn&#39;t finish.&quot;</strong> You pressed <strong>Restart to update</strong> (or A9 Voice restarted itself when idle), but the installer never replaced the app, so this is still the old version. A9 Voice shows this once when it starts, and tries the update again by itself when you are not dictating or recording, once per start. You can also press <strong>Restart to update</strong> when it shows. If it keeps happening, restart the PC and update again, then see <a href="/docs/troubleshooting/#an-update-did-not-finish">Troubleshooting</a>.</li>
-<li><strong>&quot;The update didn&#39;t install. You can try again now or install it from the download page.&quot;</strong> The same update failed twice in one day, so A9 Voice stopped trying by itself until tomorrow. The note appears at the top of every page (where <strong>What&#39;s new</strong> opens the notes for that version) and on the Updates card. <strong>Try again</strong> installs it now (still never while you are dictating or recording); <strong>Download page</strong> opens the page for your channel, where you can install by hand. A newer version is not held back by this.</li>
+<li><strong>&quot;The update didn&#39;t install. You can try again now or install it from the download page.&quot;</strong> The same update failed twice in one day, so A9 Voice stopped trying by itself until tomorrow. The note appears at the top of every page (where <strong>What&#39;s new</strong> opens the notes for that version) and on the Updates card. <strong>Try again</strong> installs it now (still never while you are dictating or recording); <strong>Download page</strong> opens the page for your channel, where you can install by hand: on Stable the <a href="/download?pl=docs">download page</a>, on Dev that Dev version&#39;s own page on GitHub (download its <code>A9Voice-Setup-x64.exe</code> and run it). A newer version is not held back by this.</li>
 <li><strong>&quot;A9 Voice is still closing. Restart your PC to finish the update; A9 Voice will update itself next time it starts.&quot;</strong> The installer could not end the running copy of A9 Voice, even after waiting and trying to force it. Nothing was changed: the version you had still works. Restart the PC; the update installs by itself the next time A9 Voice starts.</li>
 <li><strong>The version line says &quot;Couldn&#39;t check&quot;.</strong> The check could not finish. Press <strong>Check for updates</strong> again in a minute.</li>
 </ul>
@@ -247,7 +247,7 @@
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.55</a>
+        <a class="sf-ver" href="/changelog/">v1.0.56</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>
