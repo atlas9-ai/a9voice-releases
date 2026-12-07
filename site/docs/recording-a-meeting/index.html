@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.54"
+      "softwareVersion": "1.0.55"
     }
   ]
 }
@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Notes</p>
       <h1>Recording a meeting</h1>
       <p class="docs-lead">Notes records a call, a video or a voice note from your microphone and your computer's audio, with no bot in the meeting. Use this page to start, watch and stop a recording, by hand or by itself.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.53</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.56</p>
       <p>New to it? Watch Sara record a first meeting.</p>
 <p><a class="lesson-card" href="/media/a9voice-lesson-meeting-16x9.mp4" data-lesson="meeting" data-title="Your first meeting" data-src16="/media/a9voice-lesson-meeting-16x9.mp4" data-src9="/media/a9voice-lesson-meeting-9x16.mp4" data-poster="/media/a9voice-lesson-meeting-poster.jpg" data-vtt="/media/a9voice-lesson-meeting-16x9.vtt" aria-label="Play video: Your first meeting (0:57)"><span class="lesson-thumb"><img src="/media/a9voice-lesson-meeting-card.webp" srcset="/media/a9voice-lesson-meeting-card.webp 640w, /media/a9voice-lesson-meeting-card-960.webp 960w, /media/a9voice-lesson-meeting-card-1280.webp 1280w" sizes="(max-width: 600px) min(100vw, 360px), 320px" width="640" height="360" alt="" loading="lazy" decoding="async"><span class="lesson-play" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 20 20" focusable="false"><path d="M6.5 3.2v13.6L17 10z" fill="currentColor"/></svg></span><span class="lesson-dur" aria-hidden="true">0:57</span></span><span class="lesson-title">Your first meeting</span><span class="lesson-sub">Watch the 1-minute video</span></a></p>
 <h2 id="what-notes-records">What Notes records<a class="anchor" href="#what-notes-records" aria-label="Link to What Notes records">#</a></h2>
@@ -234,7 +234,7 @@
 <li><strong>Where it opens:</strong> the lower left of your main screen, just above the taskbar. A9 Voice remembers where you put it for each set of screens, so a laptop on its own and the same laptop on a dock each keep their own place.</li>
 <li><strong>One bar, three sizes:</strong> <strong>Small</strong> (the animated level bars, the time and a <strong>›</strong> button), the full <strong>Bar</strong>, and the bar with the <a href="/docs/live-window/">Live feed</a> hung under it. They share the same left edge, the same top and the same screen. <strong>Minimize</strong> (or a double-click on the bar) shrinks the bar to Small <strong>where it is</strong>; nothing moves to another place or another screen, and the Live feed hides with it. A paused recording shows an amber pause mark instead of the red dot, and a dimmer level tile.</li>
 <li><strong>Bring it back:</strong> click <strong>›</strong>, or click Small itself (a press that moves is a drag, not a click). Hovering Small does nothing but show a tooltip. The bar opens in place, with the Live feed open or closed as you left it. The left-click on the A9 Voice tray icon and the show / hide key (<kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>B</kbd>, <strong>Show recording bar</strong> in <strong>Settings › Notes › Recording</strong>) switch between Small and the bar the same way, so something is always on screen while a recording runs.</li>
-<li><strong>Move it in any size:</strong> press on the bar or on Small and drag. Near a screen edge it snaps there, and it always stays fully on a screen, never under the taskbar. Dragging Small moves the whole thing, and the bar opens from the new spot (the Live feed opens above it if there is no room below). Small is always on top of other windows, the main A9 Voice window included.</li>
+<li><strong>Move it in any size:</strong> press on the bar or on Small and drag. Near a screen edge it snaps there, and it always stays fully on a screen, never under the taskbar. Dragging Small moves the whole thing, and the bar opens from the new spot (if the Live feed has no room below it, the bar and the feed move up together). Small is always on top of other windows, the main A9 Voice window included.</li>
 <li><strong>Remembered:</strong> A9 Voice remembers the size you left it at and the spot, for each set of screens, so a laptop on its own and the same laptop on a dock each keep their own place. If the screen it was on is gone, it goes back to the lower left of your main screen.</li>
 <li><strong>Start over:</strong> right-click the tray icon and choose <strong>Reset bar position</strong>. The bar goes back to the lower left of your main screen.</li>
 </ul>
@@ -253,7 +253,12 @@
 <p><figure class="shot"><img src="/img/docs/recording-a-meeting-discard-1x.webp" srcset="/img/docs/recording-a-meeting-discard-1x.webp 1x, /img/docs/recording-a-meeting-discard.webp 2x" width="562" height="84" alt="The bar asking whether to discard the recording" loading="lazy" decoding="async"><figcaption>Discard deletes the audio, the files and the note.</figcaption></figure></p>
 </li>
 </ol>
-<p>Every other way of stopping asks the same question. The tray&#39;s <strong>Stop recording</strong>, the record key, the <strong>Stop</strong> button in the sidebar and on the note page, and the stop button in the <a href="/docs/live-window/">Live window</a> bring the bar back (from the mini pill too) and put <strong>Stop recording?</strong> on it, with <strong>Stop</strong>, <strong>Stop &amp; discard…</strong> and the <strong>x</strong>. Nothing stops until you answer. The cards that already ask something, <strong>Meeting ended</strong> and <strong>Still recording?</strong>, have their own <strong>Stop now</strong>.</p>
+<p>Every other way of stopping asks too, and nothing stops until you answer:</p>
+<ul>
+<li><strong>In the A9 Voice window</strong>, the question appears right where you clicked. On the note page&#39;s recording box, <strong>Stop</strong> turns the row of buttons into <strong>Stop recording?</strong> with <strong>Stop</strong> and <strong>Keep recording</strong>, and <strong>Stop &amp; discard</strong> into <strong>Discard this recording? This can&#39;t be undone.</strong> with <strong>Discard</strong> and <strong>Keep recording</strong>. The <strong>Stop</strong> button in the sidebar asks <strong>Stop recording?</strong> in the sidebar, with <strong>Stop</strong> and <strong>Cancel</strong>. If you shrank the sidebar to icons, it opens the recording&#39;s note page with the question already showing. <kbd>Esc</kbd>, the second button or a click anywhere else keeps recording.</li>
+<li><strong>The tray&#39;s Stop recording, the record key and the stop button in the <a href="/docs/live-window/">Live window</a></strong> bring the bar back (from Small too) and put <strong>Stop recording?</strong> on it, with <strong>Stop</strong>, <strong>Stop &amp; discard…</strong> and the <strong>x</strong>.</li>
+</ul>
+<p>Only one question is open at a time: when one opens in the A9 Voice window, the bar&#39;s closes, and the other way round. The cards that already ask something, <strong>Meeting ended</strong> and <strong>Still recording?</strong>, have their own <strong>Stop now</strong>.</p>
 <p>After you stop, a card says <strong>Saved. Transcribing…</strong>.</p>
 <p><figure class="shot"><img src="/img/docs/recording-a-meeting-saved-1x.webp" srcset="/img/docs/recording-a-meeting-saved-1x.webp 1x, /img/docs/recording-a-meeting-saved.webp 2x" width="372" height="94" alt="The bar after stopping: Saved, Transcribing" loading="lazy" decoding="async"><figcaption>When the note is finished the card says Note ready, with an Open button.</figcaption></figure></p>
 <h3 id="when-a-recording-stops-by-itself">When a recording stops by itself<a class="anchor" href="#when-a-recording-stops-by-itself" aria-label="Link to When a recording stops by itself">#</a></h3>
@@ -354,7 +359,7 @@
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.54</a>
+        <a class="sf-ver" href="/changelog/">v1.0.55</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>
