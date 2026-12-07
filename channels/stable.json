@@ -1,13 +1,13 @@
 {
-  "version": "1.0.55",
-  "notes": "- Settings › Updates shows what's new in your version, with a link to the full release notes.\n- When an update is ready, **What's new** beside **Restart A9 Voice** opens the notes for the new version.",
-  "pub_date": "2026-11-28T19:27:39Z",
+  "version": "1.0.56",
+  "notes": "- The recording bar stays locked to the top-left corner of the Live window, even at the edge of the screen.\n- Stop and Stop & discard in the app now ask right where you clicked.",
+  "pub_date": "2026-12-07T19:27:16Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcExXNUxzdnJEMjQ1NWx4TnJKaTFQYzROVHRSMENRN0hxZ29nSmp4QVVveXVMZk0zb2tXRnZQN3JUaS9IaE5ZVjZGeEZtSWk1dTI3d3EzS2ROb2hmaWc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkzNjMyCWZpbGU6QTkgVm9pY2VfMS4wLjU1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNTUKSjE5YWQrVXR4RmloNTZsU1dRVFJpTmF1SExWYnh1V3hJU1EwdTNxY0JWUU1ZQ1FOVXE2UVJNR3JtU01TUmNEVmtFR3NsWVBnOGtTSDVZMFdSZUl4QUE9PQo=",
-      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.55/A9Voice_1.0.55_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEdOWmk2OFVpQ0xBeVhxakZLV01rYmpZdTlrOGI4M1RWUW5lckU3MTdDTGtDMkNCQTFva0cwYzFvWnNaeHY0MzhqbHVJSVJ0VFhVK1BkdndoZDVCcmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjcxMjU2CWZpbGU6QTkgVm9pY2VfMS4wLjU2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNTYKVVBKaGlBcHBUZjVFZklWSWx3MUY3enpXVUNzVGtDL0xJS21wM2dIMmwyNnhDVTFSMFRhK3NWNnJVMXFGOUVZeWpqRUxFZkpkS0hVMDVRUHVISDUxRHc9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.56/A9Voice_1.0.56_x64-setup.exe"
     }
   },
-  "installer_sha256": "85b37c7bffd367a5b0e17f73da566bf2ade13f85d8e5a80e1ddc5604f9a9bbe2",
-  "installer_size": 13623152
+  "installer_sha256": "a71bc4e56acc43a940930f618745a8d519b3629d029a51058ad149d0401cf956",
+  "installer_size": 13622776
 }
