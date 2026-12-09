@@ -123,7 +123,7 @@
 <div class="docs-group"><h2 class="docs-group-h">Start here</h2><ul><li><a href="/docs/">Getting started</a></li><li><a href="/docs/video-tutorials/">Video tutorials</a></li></ul></div>
 <div class="docs-group"><h2 class="docs-group-h">Transcribe</h2><ul><li><a href="/docs/transcribe/">Transcribe</a></li><li><a href="/docs/dictionary/">Dictionary</a></li></ul></div>
 <div class="docs-group"><h2 class="docs-group-h">Speech and AI</h2><ul><li><a href="/docs/models/" aria-current="page">Models</a></li><li><a href="/docs/speech-models/">Speech models</a></li><li><a href="/docs/language-models/">Language models</a></li><li><a href="/docs/usage-and-cost/">Usage and cost</a></li></ul></div>
-<div class="docs-group"><h2 class="docs-group-h">Notes</h2><ul><li><a href="/docs/recording-a-meeting/">Recording a meeting</a></li><li><a href="/docs/live-window/">Live window</a></li><li><a href="/docs/speakers-on-this-pc/">Speakers on this PC</a></li><li><a href="/docs/note-page/">The note page</a></li><li><a href="/docs/voices/">Voices (voice recognition)</a></li><li><a href="/docs/templates-and-export/">Templates and export</a></li><li><a href="/docs/search-and-ask/">Search and Ask</a></li><li><a href="/docs/asking-your-notes/">Asking your notes</a></li></ul></div>
+<div class="docs-group"><h2 class="docs-group-h">Notes</h2><ul><li><a href="/docs/recording-a-meeting/">Recording a meeting</a></li><li><a href="/docs/notetaker-bot/">Notetaker bot (optional)</a></li><li><a href="/docs/live-window/">Live window</a></li><li><a href="/docs/speakers-on-this-pc/">Speakers on this PC</a></li><li><a href="/docs/note-page/">The note page</a></li><li><a href="/docs/voices/">Voices (voice recognition)</a></li><li><a href="/docs/templates-and-export/">Templates and export</a></li><li><a href="/docs/search-and-ask/">Search and Ask</a></li><li><a href="/docs/asking-your-notes/">Asking your notes</a></li></ul></div>
 <div class="docs-group"><h2 class="docs-group-h">Connect</h2><ul><li><a href="/docs/connector/">Connector for AI apps (MCP)</a></li><li><a href="/docs/webhooks/">Webhooks</a></li></ul></div>
 <div class="docs-group"><h2 class="docs-group-h">Reference</h2><ul><li><a href="/docs/settings-reference/">Settings reference</a></li><li><a href="/docs/updates-and-channels/">Updates and channels</a></li><li><a href="/docs/privacy-and-data/">Privacy and data</a></li><li><a href="/docs/privacy/">Anonymous usage counts</a></li><li><a href="/docs/keyboard-shortcuts/">Keyboard shortcuts</a></li><li><a href="/docs/troubleshooting/">Troubleshooting and FAQ</a></li></ul></div>
       </nav>
@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Speech and AI</p>
       <h1>Models</h1>
       <p class="docs-lead">One page for every model A9 Voice uses, organized by job: dictation, meeting notes, summaries, Ask and Enhance.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.48</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.59</p>
       <p>People think in jobs, not in engines. <strong>Settings › Models</strong> starts with what each job uses and a <strong>Change</strong> button for each, and keeps the keys and downloads underneath.</p>
 <p><figure class="shot"><img src="/img/docs/models-jobs-1x.webp" srcset="/img/docs/models-jobs-1x.webp 1x, /img/docs/models-jobs.webp 2x" width="806" height="1075" alt="Settings, Models: a row per job, each with its model and a blue Change button." loading="lazy" decoding="async"><figcaption>What each job uses. Change opens the right list.</figcaption></figure></p>
 <h2 id="what-each-job-uses">What each job uses<a class="anchor" href="#what-each-job-uses" aria-label="Link to What each job uses">#</a></h2>
@@ -145,6 +145,7 @@
 <tr><td><strong>Live transcript</strong> (during the call)</td><td>A draft you can read and name speakers in while the meeting goes on. Not the finished transcript: see <a href="#two-passes">Two passes</a>.</td><td>the live sources that are set up (a service whose key is saved, or a model on this PC that keeps up), the same list as <strong>Settings › Notes › Live window › Live transcript by</strong></td></tr>
 <tr><td><strong>Meeting notes</strong> (after the call)</td><td>Speech-to-text for recordings. Telling speakers apart matters most.</td><td>speech services and models on this PC</td></tr>
 <tr><td><strong>Summaries</strong></td><td>The language model that writes titles, summaries and tags.</td><td>every language model you have a key for</td></tr>
+<tr><td><strong>Notetaker bot</strong> (optional)</td><td>Sends a named bot into a Zoom, Teams or Google Meet call by its link. None until you set up a service and a key. The audio is written up by your Meeting notes model. See <a href="/docs/notetaker-bot/">Notetaker bot</a>.</td><td>None, or Recall.ai</td></tr>
 <tr><td><strong>Ask: Quick</strong></td><td>Short answers from about 10 passages. It also thinks of the extra searches for a Deep answer.</td><td>language models, or <strong>Same as Summaries</strong></td></tr>
 <tr><td><strong>Ask: Deep</strong></td><td>Deep answers that find every meeting a topic came up in, and the longer templates such as Briefing: up to 120 passages, with dates and quotes.</td><td>language models, or <strong>Same as Summaries</strong></td></tr>
 <tr><td><strong>Enhance</strong></td><td>Cleans up dictation when <strong>Enhance with AI</strong> is on.</td><td>language models, or <strong>Same as Summaries</strong></td></tr>
@@ -218,6 +219,7 @@ After the chip, a short note in grey, such as <strong>Fast after the call</stron
 <li><a href="/docs/asking-your-notes/">Asking your notes</a>: Quick and Deep answers.</li>
 <li><a href="/docs/search-and-ask/">Search and Ask</a>: find words in your notes.</li>
 <li><a href="/docs/recording-a-meeting/">Recording a meeting</a>: notes and speakers.</li>
+<li><a href="/docs/notetaker-bot/">Notetaker bot</a>: an optional bot that joins a call by its link.</li>
 </ul>
 
       <p class="docs-help">Something missing or wrong? <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>, or use <strong>Copy diagnostics</strong> in Settings › General when asking for help.</p>
