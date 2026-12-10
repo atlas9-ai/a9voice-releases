@@ -1,13 +1,13 @@
 {
-  "version": "1.0.59",
-  "notes": "- **An optional notetaker bot.** Set up Recall.ai with your own key in **Settings › Models**, then **Send notetaker** from Notes or the tray: a named bot joins a Zoom, Teams or Google Meet call by its link, and the notes come back here like any other, with the speakers named from the meeting app's own list. Off by default; no bot joins unless you send one. See [Notetaker bot (optional)](/docs/notetaker-bot/).",
-  "pub_date": "2026-12-09T22:58:33Z",
+  "version": "1.0.60",
+  "notes": "- **Never pay twice for one meeting:** A9 Voice now asks when this PC and your notetaker bot are both in a meeting, and makes notes only once.\n- The recording bar and the Live window show your bot's state, with **Switch to the bot** and **Remove bot**. See [Bot or this PC?](/docs/notetaker-bot/#bot-or-this-pc).",
+  "pub_date": "2026-12-10T19:58:08Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEd4WGYxNjdUMWM3MTdwVURreTU0TGQxdVNxb3Avdm1sd2JzcithMWd5NHpyZWREMXNiOFJOMFllcm9ra2ZnSUpTem1TZGwwU0VTSnJHREZXUDIvRUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU2Njk4CWZpbGU6QTkgVm9pY2VfMS4wLjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNTkKb3hZU1hHMGwrY0tmWFJOd1hDT1pTcGo3NERFRWdEekpZTVAzV21iTnBFTjdCUkFjVnBIMmRRSkRESndxeWpQR3UzTThvUXNoZ3hCVmxML3o0bTZWQVE9PQo=",
-      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.59/A9Voice_1.0.59_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEhBUmZ6K0x3MUlTdDhiTEI5ZTlFMWJOZ3ZEWDgyczRuSnEwbGpBczFDNHpUVWdia1poaHVSUWwvelp1cUZIYThJRW1hTmVSTkZjK3NqaVJ2cVlTZUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTMyMjcwCWZpbGU6QTkgVm9pY2VfMS4wLjYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNjAKVUsrakFnNUhwLzdTL2JvMENVQUpTYUlMaHQvRk5KNUxibHB0SWJxWVIxd2prQWZ4TnNXYnYxOXFpOFFHUDUzTmdHQzFDOVJTa3cvSXdaVnJFVk1GQlE9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.60/A9Voice_1.0.60_x64-setup.exe"
     }
   },
-  "installer_sha256": "d778671a0f4c1407a86fa44a7a62dfe74318f633edb36d727155992cf15a42ca",
-  "installer_size": 13731504
+  "installer_sha256": "87177ec48a7fc28375e1b31da6ba4c93c72667d5d63e807b6546caa737788f2c",
+  "installer_size": 13776072
 }
