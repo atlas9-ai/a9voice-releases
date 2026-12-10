@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.57"
+      "softwareVersion": "1.0.59"
     }
   ]
 }
@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Notes</p>
       <h1>Notetaker bot (optional)</h1>
       <p class="docs-lead">Send a named bot into a Zoom, Teams or Google Meet call by its link, when you can't record on your own PC. It records the meeting at a service you choose, and the notes come back here like any other. It is off until you set it up, and it uses your own key.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.59</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.60</p>
       <p><strong>No bot by default. A bot only when you choose one.</strong> A9 Voice records meetings on your own PC, from your microphone and
 the sound your PC plays, and that stays the way to do it. A notetaker bot is the other way: a participant with a name
 that joins the meeting itself. Use it when you can&#39;t record on your PC, for example when you are on a phone, or for a
@@ -176,6 +176,33 @@ twice and you would pay for both.</p>
 <p>When the bot joins, it can post a message in the meeting chat so people know. The box holds a sentence you can edit, and it
 is remembered. Turn <strong>Post this when the bot joins</strong> off to send none. A service or meeting type that can&#39;t post a chat
 message says so in the window; Teams channel meetings, for example, don&#39;t take it.</p>
+<h2 id="bot-or-this-pc">Bot or this PC?<a class="anchor" href="#bot-or-this-pc" aria-label="Link to Bot or this PC?">#</a></h2>
+<ul>
+<li><strong>This PC</strong> costs nothing extra and nobody sees a participant, but it has to be on and in the meeting.</li>
+<li><strong>The bot</strong> works while you are away or on a phone, is visible to everyone and bills by the hour.</li>
+<li><strong>Both</strong> gives you a spare recording; you pay for the bot, and the notes are still made once.</li>
+</ul>
+<p>A9 Voice notices when the bot and this PC are in the same meeting, so one meeting never becomes two notes or two
+transcription bills.</p>
+<ul>
+<li><strong>You send a bot while this PC is recording that meeting:</strong> choose <strong>Keep this PC</strong> (no bot is sent), <strong>Switch to the
+bot</strong> (this PC stops only once the bot says it is recording; in the lobby, refused or failed, this PC keeps recording and
+you are told) or <strong>Both</strong>.</li>
+<li><strong>This PC starts recording while your bot is already there:</strong> &quot;Your notetaker bot is already in this meeting.&quot; Choose
+<strong>Stop recording here</strong> or <strong>Keep both</strong>. With no answer in 60 seconds, both keep recording.</li>
+<li>The recording bar and the Live window show the bot with its state (<strong>Joining</strong>, <strong>Lobby</strong>, <strong>Recording</strong>) and a menu:
+<strong>Switch to the bot</strong> or <strong>Remove bot</strong>. While only the bot records, the bar and the tray say <strong>Your bot is recording
+this meeting</strong>.</li>
+</ul>
+<p>The note is made from the bot&#39;s audio, or from this PC&#39;s when you prefer this PC or the bot&#39;s recording failed. The other
+recording is kept beside the note as a backup, not transcribed, and goes when your <strong>Keep notes audio</strong> time is up. If you
+switched in the middle of a meeting, the note joins the two, so each minute is written once. Names you tagged while
+recording are kept.</p>
+<p><strong>Settings › Notetaker bot › When the bot and this PC are in the same meeting</strong> decides it for you: <strong>Ask</strong> (the default),
+<strong>Prefer this PC</strong> or <strong>Prefer the bot</strong>. A preference acts without asking only when the meeting&#39;s ID shows that it is the
+same meeting (a Google Meet tab shows its code). When it is only the same app at the same time, A9 Voice says it is
+probably the same and asks, and a recording is never stopped on a guess. If a note turns out to hold two different
+meetings, <strong>Not the same meeting? Make its own note</strong> splits them.</p>
 <h2 id="what-the-notes-page-shows">What the Notes page shows<a class="anchor" href="#what-the-notes-page-shows" aria-label="Link to What the Notes page shows">#</a></h2>
 <p>Each bot you send has a card at the top of <strong>Notes</strong>, in the service&#39;s own words:</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Card</th><th scope="col">Meaning</th></tr></thead><tbody>
@@ -229,7 +256,7 @@ recording in your account at the service.</li>
       <p class="docs-help">Something missing or wrong? <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>, or use <strong>Copy diagnostics</strong> in Settings › General when asking for help.</p>
       <nav class="docs-steps" aria-label="Previous and next page"><a class="docs-step prev" href="/docs/recording-a-meeting/"><span class="docs-step-l">Previous</span><span>Recording a meeting</span></a><a class="docs-step next" href="/docs/live-window/"><span class="docs-step-l">Next</span><span>Live window</span></a></nav>
     </article>
-    <nav class="docs-toc" aria-label="On this page"><h2 class="docs-toc-h">On this page</h2><ul><li class="d2"><a href="#before-you-send-one">Before you send one</a></li><li class="d2"><a href="#set-it-up">Set it up</a></li><li class="d2"><a href="#send-a-notetaker">Send a notetaker</a></li><li class="d3"><a href="#the-chat-notice">The chat notice</a></li><li class="d2"><a href="#what-the-notes-page-shows">What the Notes page shows</a></li><li class="d2"><a href="#after-the-meeting">After the meeting</a></li><li class="d2"><a href="#your-data">Your data</a></li><li class="d2"><a href="#if-something-goes-wrong">If something goes wrong</a></li><li class="d2"><a href="#related">Related</a></li></ul></nav>
+    <nav class="docs-toc" aria-label="On this page"><h2 class="docs-toc-h">On this page</h2><ul><li class="d2"><a href="#before-you-send-one">Before you send one</a></li><li class="d2"><a href="#set-it-up">Set it up</a></li><li class="d2"><a href="#send-a-notetaker">Send a notetaker</a></li><li class="d3"><a href="#the-chat-notice">The chat notice</a></li><li class="d2"><a href="#bot-or-this-pc">Bot or this PC?</a></li><li class="d2"><a href="#what-the-notes-page-shows">What the Notes page shows</a></li><li class="d2"><a href="#after-the-meeting">After the meeting</a></li><li class="d2"><a href="#your-data">Your data</a></li><li class="d2"><a href="#if-something-goes-wrong">If something goes wrong</a></li><li class="d2"><a href="#related">Related</a></li></ul></nav>
   </main>
 </div>
 <footer class="sitefoot">
@@ -244,7 +271,7 @@ recording in your account at the service.</li>
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.57</a>
+        <a class="sf-ver" href="/changelog/">v1.0.59</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>
