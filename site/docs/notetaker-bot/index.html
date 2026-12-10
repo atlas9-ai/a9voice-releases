@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Notes</p>
       <h1>Notetaker bot (optional)</h1>
       <p class="docs-lead">Send a named bot into a Zoom, Teams or Google Meet call by its link, when you can't record on your own PC. It records the meeting at a service you choose, and the notes come back here like any other. It is off until you set it up, and it uses your own key.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.60</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.61</p>
       <p><strong>No bot by default. A bot only when you choose one.</strong> A9 Voice records meetings on your own PC, from your microphone and
 the sound your PC plays, and that stays the way to do it. A notetaker bot is the other way: a participant with a name
 that joins the meeting itself. Use it when you can&#39;t record on your PC, for example when you are on a phone, or for a
@@ -217,10 +217,25 @@ meetings, <strong>Not the same meeting? Make its own note</strong> splits them.<
 <tr><td><strong>Notes ready</strong></td><td>The note is in your list. <strong>Open notes</strong> goes to it.</td></tr>
 </tbody></table></div>
 <p>If the bot has been in the meeting for 3 minutes and the service still hasn&#39;t said it is recording, Windows shows a
-notification, &quot;Your notetaker isn&#39;t recording&quot;, and the card says to check the meeting window. <strong>Remove bot</strong> asks the bot
-to leave the meeting (or cancels a scheduled one), and asks you first.</p>
+notification, &quot;Your notetaker isn&#39;t recording&quot;, with the reason when the service gives one, and the card says to check the
+meeting window. <strong>Remove bot</strong> asks the bot to leave the meeting (or cancels a scheduled one), and asks you first.</p>
+<h3 id="when-it-didnt-record">When it didn&#39;t record<a class="anchor" href="#when-it-didnt-record" aria-label="Link to When it didn't record">#</a></h3>
+<p>A bot that was never let in, was not allowed to record, or whose meeting ended first says so on its card, for example
+&quot;The meeting ended before the bot was let in.&quot; <strong>Details</strong> lists what happened and when. <strong>Dismiss</strong> takes a finished card
+off the page.</p>
+<p>A bot that is still joining, in the lobby or not recording two hours after its last step is shown as ended: the service&#39;s
+own waiting limits are shorter than that. If the service can&#39;t be reached for two hours, the card offers <strong>Dismiss</strong> too.
+That only takes the card off this PC; it doesn&#39;t stop a bot that is still in a meeting.</p>
 <p>A9 Voice reads the bot&#39;s state from the service about every 15 seconds while a bot is out, so it has to be running (it can
 sit in the tray). If you quit it, it picks up where it left off the next time it starts, and the notes are made then.</p>
+<h3 id="if-the-notes-already-came-from-this-pc">If the notes already came from this PC<a class="anchor" href="#if-the-notes-already-came-from-this-pc" aria-label="Link to If the notes already came from this PC">#</a></h3>
+<p>If A9 Voice only gets the bot&#39;s recording after this PC has already written the meeting&#39;s note (it was closed during the
+meeting, or an update brought in a recording it had missed), the recording joins that note instead of making a second one.
+Nothing is transcribed again: the bot&#39;s audio is kept beside the note, and the names from the meeting app&#39;s list name the
+speakers. A name you typed stays. It joins a note only when the meeting app is the same and the two overlap for most of
+their length, and <strong>Not the same meeting? Make its own note</strong> splits them.</p>
+<p><strong>Re-make notes from the bot&#39;s audio</strong> on that note writes the transcript and summary again from the bot&#39;s recording, with
+the notes engine you chose. This PC&#39;s recording is then the one kept beside the note.</p>
 <h2 id="after-the-meeting">After the meeting<a class="anchor" href="#after-the-meeting" aria-label="Link to After the meeting">#</a></h2>
 <ol>
 <li>A9 Voice downloads the audio and the service&#39;s list of who spoke when.</li>
@@ -256,7 +271,7 @@ recording in your account at the service.</li>
       <p class="docs-help">Something missing or wrong? <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>, or use <strong>Copy diagnostics</strong> in Settings › General when asking for help.</p>
       <nav class="docs-steps" aria-label="Previous and next page"><a class="docs-step prev" href="/docs/recording-a-meeting/"><span class="docs-step-l">Previous</span><span>Recording a meeting</span></a><a class="docs-step next" href="/docs/live-window/"><span class="docs-step-l">Next</span><span>Live window</span></a></nav>
     </article>
-    <nav class="docs-toc" aria-label="On this page"><h2 class="docs-toc-h">On this page</h2><ul><li class="d2"><a href="#before-you-send-one">Before you send one</a></li><li class="d2"><a href="#set-it-up">Set it up</a></li><li class="d2"><a href="#send-a-notetaker">Send a notetaker</a></li><li class="d3"><a href="#the-chat-notice">The chat notice</a></li><li class="d2"><a href="#bot-or-this-pc">Bot or this PC?</a></li><li class="d2"><a href="#what-the-notes-page-shows">What the Notes page shows</a></li><li class="d2"><a href="#after-the-meeting">After the meeting</a></li><li class="d2"><a href="#your-data">Your data</a></li><li class="d2"><a href="#if-something-goes-wrong">If something goes wrong</a></li><li class="d2"><a href="#related">Related</a></li></ul></nav>
+    <nav class="docs-toc" aria-label="On this page"><h2 class="docs-toc-h">On this page</h2><ul><li class="d2"><a href="#before-you-send-one">Before you send one</a></li><li class="d2"><a href="#set-it-up">Set it up</a></li><li class="d2"><a href="#send-a-notetaker">Send a notetaker</a></li><li class="d3"><a href="#the-chat-notice">The chat notice</a></li><li class="d2"><a href="#bot-or-this-pc">Bot or this PC?</a></li><li class="d2"><a href="#what-the-notes-page-shows">What the Notes page shows</a></li><li class="d3"><a href="#when-it-didnt-record">When it didn't record</a></li><li class="d3"><a href="#if-the-notes-already-came-from-this-pc">If the notes already came from this PC</a></li><li class="d2"><a href="#after-the-meeting">After the meeting</a></li><li class="d2"><a href="#your-data">Your data</a></li><li class="d2"><a href="#if-something-goes-wrong">If something goes wrong</a></li><li class="d2"><a href="#related">Related</a></li></ul></nav>
   </main>
 </div>
 <footer class="sitefoot">
