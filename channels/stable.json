@@ -1,13 +1,13 @@
 {
-  "version": "1.0.57",
-  "notes": "- On the Dev channel, **Download page** after an update that didn't install now opens that Dev version's own page on GitHub, where you can install it by hand. Every download from a9voice.com is the Stable build.\n- Dev builds are marked Pre-release on GitHub.",
-  "pub_date": "2026-12-07T21:31:35Z",
+  "version": "1.0.59",
+  "notes": "- **An optional notetaker bot.** Set up Recall.ai with your own key in **Settings › Models**, then **Send notetaker** from Notes or the tray: a named bot joins a Zoom, Teams or Google Meet call by its link, and the notes come back here like any other, with the speakers named from the meeting app's own list. Off by default; no bot joins unless you send one. See [Notetaker bot (optional)](/docs/notetaker-bot/).",
+  "pub_date": "2026-12-09T22:58:33Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEpyMVlOckExK3cveTRlbEVtdXZoT0lnckQ1a1JrdGpKRHhmYTNxWFRxR2p3dEU2aHNIdVQ5OE9Cb1FFa2xUZ3d1REZMTi84MWJUNzVxeWYzWUVWalE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2Njc4NzAzCWZpbGU6QTkgVm9pY2VfMS4wLjU3X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNTcKbzdrSldpR0VzWXVBamFIaHc1ZldOMkR4WTNMMnJhUTNlTEh6TS8zTFQwbEczVHExaVpvaG9xSmhNNUdQWWdRTHFKVVo4dWpTdENOdnoyaDZmQkxHRFE9PQo=",
-      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.57/A9Voice_1.0.57_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEd4WGYxNjdUMWM3MTdwVURreTU0TGQxdVNxb3Avdm1sd2JzcithMWd5NHpyZWREMXNiOFJOMFllcm9ra2ZnSUpTem1TZGwwU0VTSnJHREZXUDIvRUFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODU2Njk4CWZpbGU6QTkgVm9pY2VfMS4wLjU5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNTkKb3hZU1hHMGwrY0tmWFJOd1hDT1pTcGo3NERFRWdEekpZTVAzV21iTnBFTjdCUkFjVnBIMmRRSkRESndxeWpQR3UzTThvUXNoZ3hCVmxML3o0bTZWQVE9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.59/A9Voice_1.0.59_x64-setup.exe"
     }
   },
-  "installer_sha256": "39d990a2dac18f5bd33212e34a8e2c9a3e15f1c00ccea78eba7d6858d58a9dfa",
-  "installer_size": 13620512
+  "installer_sha256": "d778671a0f4c1407a86fa44a7a62dfe74318f633edb36d727155992cf15a42ca",
+  "installer_size": 13731504
 }
