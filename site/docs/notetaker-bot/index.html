@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Notes</p>
       <h1>Notetaker bot (optional)</h1>
       <p class="docs-lead">Send a named bot into a Zoom, Teams or Google Meet call by its link, when you can't record on your own PC. It records the meeting at a service you choose, and the notes come back here like any other. It is off until you set it up, and it uses your own key.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.65</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.66</p>
       <p><strong>No bot by default. A bot only when you choose one.</strong> A9 Voice records meetings on your own PC, from your microphone and
 the sound your PC plays, and that stays the way to do it. A notetaker bot is the other way: a participant with a name
 that joins the meeting itself. Use it when you can&#39;t record on your PC, for example when you are on a phone, or for a
@@ -270,6 +270,11 @@ person&#39;s turns and the name reads as a person.</p>
 <p>Teams lists people as &quot;Doe, Jane&quot;, often with their organization. A9 Voice writes that name <strong>Jane Doe</strong>, and when
 you already have a Jane Doe on your notes, in your saved voices or as yourself, the note joins that person. Notes an
 earlier version saved the other way are put right once, when you update. Names you typed stay as you typed them.</p>
+<p>The meeting app&#39;s list also says who was there, so no one is added who wasn&#39;t. A shared screen&#39;s sound, an echo or a
+noise can come out of the speech model as one more &quot;Speaker&quot;. Each such line goes to the participant who was speaking
+at that moment, or, when nobody was, is shown as <strong>Other audio</strong>: quieter in the transcript, not counted as a person,
+not in the people lists and never given an action item. A speaker you named yourself stays. Notes made earlier are
+relabelled once, when you update, without transcribing them again.</p>
 </li>
 <li><p>The note is tagged <strong>Notetaker bot</strong> and the meeting app (<strong>Zoom</strong>, <strong>Teams</strong> or <strong>Meet</strong>), and its page says what the
 bot cost and what became of the recording at the service: deleted, kept, or, if the delete failed, still there and why.</p>
