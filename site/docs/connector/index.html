@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Connector for AI apps (MCP) · A9 Voice Manual</title>
-<meta name="description" content="Let an AI app on your PC, such as Claude Desktop or ChatGPT desktop, search and read your A9 Voice notes, so you can ask it about your meetings. Claude Desktop takes it as an extension in one click. It is read only, off until you turn it on, and nothing leaves your PC except what that app reads.">
+<meta name="description" content="Let an AI app on your PC, such as Claude Desktop or ChatGPT desktop, search and read your A9 Voice notes, so you can ask it about your meetings. Claude Desktop takes it as an extension in one click. It cannot change a note or post anything, it is off until you turn it on, and nothing leaves your PC except what that app reads.">
 
 <meta name="theme-color" content="#0B0C0E">
 <meta name="color-scheme" content="dark">
@@ -15,7 +15,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="A9 Voice">
 <meta property="og:title" content="Connector for AI apps (MCP) · A9 Voice Manual">
-<meta property="og:description" content="Let an AI app on your PC, such as Claude Desktop or ChatGPT desktop, search and read your A9 Voice notes, so you can ask it about your meetings. Claude Desktop takes it as an extension in one click. It is read only, off until you turn it on, and nothing leaves your PC except what that app reads.">
+<meta property="og:description" content="Let an AI app on your PC, such as Claude Desktop or ChatGPT desktop, search and read your A9 Voice notes, so you can ask it about your meetings. Claude Desktop takes it as an extension in one click. It cannot change a note or post anything, it is off until you turn it on, and nothing leaves your PC except what that app reads.">
 <meta property="og:url" content="https://a9voice.com/docs/connector/">
 <meta property="og:image" content="https://a9voice.com/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -133,8 +133,8 @@
     <article class="docs-article">
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Connect</p>
       <h1>Connector for AI apps (MCP)</h1>
-      <p class="docs-lead">Let an AI app on your PC, such as Claude Desktop or ChatGPT desktop, search and read your A9 Voice notes, so you can ask it about your meetings. Claude Desktop takes it as an extension in one click. It is read only, off until you turn it on, and nothing leaves your PC except what that app reads.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.58</p>
+      <p class="docs-lead">Let an AI app on your PC, such as Claude Desktop or ChatGPT desktop, search and read your A9 Voice notes, so you can ask it about your meetings. Claude Desktop takes it as an extension in one click. It cannot change a note or post anything, it is off until you turn it on, and nothing leaves your PC except what that app reads.</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.62</p>
       <p>The connector is a small helper that AI apps can start on your PC. Once an app is connected, you can ask it things like
 &quot;What did Priya say about the approval routing?&quot; or &quot;What action items do I have from this week?&quot; and it looks the
 answer up in your notes.</p>
@@ -144,18 +144,20 @@ answer up in your notes.</p>
 <ul>
 <li><strong>It runs on your PC.</strong> The AI app starts it itself as a small background program with no window and no tray icon.
 A9 Voice does not have to be open. It reads your notes from the same place A9 Voice keeps them.</li>
-<li><strong>It is read only.</strong> It can search and read. It cannot add, change or delete a note.</li>
+<li><strong>It reads.</strong> It can search and read. It cannot add, change or delete a note. The one other thing it can do is
+<a href="#let-claude-draft-meeting-chat-messages">draft a meeting-chat message</a> for you to review. It never posts anything.</li>
 <li><strong>It is off by default.</strong> Until you turn it on, an app that asks gets a short message instead of your notes:
 &quot;The A9 Voice connector is turned off. Turn it on in A9 Voice › Settings › Connectors.&quot;</li>
 <li><strong>You choose the apps.</strong> Nothing is shared until you connect an app yourself.</li>
 </ul>
 <h3 id="what-an-ai-app-can-ask-for">What an AI app can ask for<a class="anchor" href="#what-an-ai-app-can-ask-for" aria-label="Link to What an AI app can ask for">#</a></h3>
-<p>Once you connect an app, it can use five tools. All five are marked read only.</p>
+<p>Once you connect an app, it can use six tools. Five are marked read only; the sixth only drafts.</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Tool</th><th scope="col">What it returns</th></tr></thead><tbody>
 <tr><td><code>search_notes</code></td><td>The best matches for some words: the note&#39;s id, title and date, the time in the meeting, who spoke, which part matched and a snippet. It can be narrowed by date range, tag, person, meeting name, or notes versus dictations. Up to 50 results (10 unless it asks for more).</td></tr>
 <tr><td><code>list_notes</code></td><td>Your notes, newest first: id, title, date, length, tags and people. It can be narrowed by date, tag and person. Up to 100 (20 unless it asks for more).</td></tr>
 <tr><td><code>read_note</code></td><td>One note: its summary (the default), its full transcript with <code>[mm:ss] Speaker</code> lines, or the notes you typed during the meeting.</td></tr>
 <tr><td><code>live_transcript</code></td><td>The meeting you are recording right now: what has been said so far, with speakers, as <code>[mm:ss] Name: text</code> lines. A line still being spoken ends with &quot;(still speaking)&quot;. It can ask for only the lines since its last look, only the last few minutes, or only one person. See <a href="#let-claude-read-the-meeting-in-progress">Let Claude read the meeting in progress</a>.</td></tr>
+<tr><td><code>draft_meeting_message</code></td><td>Not a read: it leaves a chat message for you to review, for the meeting your notetaker bot is in. Nothing is posted. See <a href="#let-claude-draft-meeting-chat-messages">Let Claude draft meeting-chat messages</a>.</td></tr>
 <tr><td><code>get_action_items</code></td><td>Action items, newest first: the task, owner, due date, whether it is ticked off, and the note it came from. Done items are left out unless it asks for them.</td></tr>
 </tbody></table></div>
 <p>The tools cover your A9 Voice notes and any folders you added under <strong>Settings › Notes › Search</strong> (see
@@ -180,6 +182,16 @@ ready after the call.</p>
 <p>To keep a meeting private until its note is saved, turn off <strong>Let Claude read the meeting in progress</strong> in
 <strong>Settings › Connectors</strong>. It is on by default and applies only while the connector itself is on. Off, A9 Voice writes
 nothing at all, and Claude is told the setting is off.</p>
+<h3 id="let-claude-draft-meeting-chat-messages">Let Claude draft meeting-chat messages<a class="anchor" href="#let-claude-draft-meeting-chat-messages" aria-label="Link to Let Claude draft meeting-chat messages">#</a></h3>
+<p>While your <a href="/docs/notetaker-bot/">notetaker bot</a> is in a meeting, you can ask Claude to write something for the meeting
+chat: &quot;Tell them the draft will be ready Friday.&quot; Claude can <strong>only draft</strong>. The message appears under <strong>Ready to post</strong>
+on the bot&#39;s card on the <strong>Notes</strong> page, Windows shows a notification with <strong>Review</strong>, and you edit it and press <strong>Post</strong>,
+or <strong>Discard</strong> it. Nothing reaches the meeting without your click.</p>
+<p>Claude is told the truth about what happened: &quot;Drafted&quot;, with a note that you have to post it, or &quot;There&#39;s no notetaker
+bot in a meeting right now, so there&#39;s no chat to post to.&quot; A draft you haven&#39;t posted when the bot leaves the meeting is
+removed.</p>
+<p><strong>Let Claude draft meeting-chat messages</strong> in <strong>Settings › Connectors</strong> is on by default and applies only while the
+connector itself is on. Off, Claude is told &quot;Drafting is turned off in A9 Voice.&quot;</p>
 <h3 id="what-an-ai-app-can-never-get">What an AI app can never get<a class="anchor" href="#what-an-ai-app-can-never-get" aria-label="Link to What an AI app can never get">#</a></h3>
 <ul>
 <li><strong>Audio.</strong> No recording, ever. (The live transcript is text only.)</li>
@@ -228,7 +240,7 @@ working when Claude updates or moves its settings.</li>
 <li><strong>It works for a Store copy too.</strong> The Microsoft Store copy of A9 Voice has the same <strong>Add to Claude</strong>.</li>
 <li><strong>If A9 Voice isn&#39;t installed</strong> (you removed it, or the extension is on a PC that never had it), Claude gets one plain sentence
 from every request: &quot;A9 Voice isn&#39;t installed on this PC. Get it at a9voice.com.&quot;</li>
-<li><strong>The same five tools.</strong> The extension lists exactly the tools in <a href="#what-an-ai-app-can-ask-for">What an AI app can ask for</a>, all read only.</li>
+<li><strong>The same six tools.</strong> The extension lists exactly the tools in <a href="#what-an-ai-app-can-ask-for">What an AI app can ask for</a>.</li>
 </ul>
 <h3 id="save-the-extension-file">Save the extension file<a class="anchor" href="#save-the-extension-file" aria-label="Link to Save the extension file">#</a></h3>
 <p><strong>Save the extension file…</strong> saves a copy of <code>A9Voice-Connector.mcpb</code> wherever you choose. Use it to add the extension by hand:
@@ -393,7 +405,7 @@ was installed. Click <strong>Finish connecting...</strong> to update it.</li>
       <p class="docs-help">Something missing or wrong? <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>, or use <strong>Copy diagnostics</strong> in Settings › General when asking for help.</p>
       <nav class="docs-steps" aria-label="Previous and next page"><a class="docs-step prev" href="/docs/asking-your-notes/"><span class="docs-step-l">Previous</span><span>Asking your notes</span></a><a class="docs-step next" href="/docs/webhooks/"><span class="docs-step-l">Next</span><span>Webhooks</span></a></nav>
     </article>
-    <nav class="docs-toc" aria-label="On this page"><h2 class="docs-toc-h">On this page</h2><ul><li class="d2"><a href="#what-the-connector-does">What the connector does</a></li><li class="d3"><a href="#what-an-ai-app-can-ask-for">What an AI app can ask for</a></li><li class="d3"><a href="#let-claude-read-the-meeting-in-progress">Let Claude read the meeting in progress</a></li><li class="d3"><a href="#what-an-ai-app-can-never-get">What an AI app can never get</a></li><li class="d3"><a href="#what-it-can-read-once-you-connect-it">What it can read once you connect it</a></li><li class="d2"><a href="#turn-it-on">Turn it on</a></li><li class="d2"><a href="#add-a9-voice-to-claude-desktop">Add A9 Voice to Claude Desktop</a></li><li class="d3"><a href="#what-the-extension-is">What the extension is</a></li><li class="d3"><a href="#save-the-extension-file">Save the extension file</a></li><li class="d3"><a href="#if-your-company-manages-claude">If your company manages Claude</a></li><li class="d3"><a href="#one-copy-only">One copy only</a></li><li class="d2"><a href="#other-ways-to-connect">Other ways to connect</a></li><li class="d3"><a href="#connect-claude-desktop">Connect Claude Desktop</a></li><li class="d3"><a href="#connect-chatgpt-desktop-or-another-app">Connect ChatGPT desktop or another app</a></li><li class="d2"><a href="#see-what-apps-asked">See what apps asked</a></li><li class="d2"><a href="#turn-it-off-or-remove-it">Turn it off or remove it</a></li><li class="d2"><a href="#if-something-goes-wrong">If something goes wrong</a></li><li class="d2"><a href="#related">Related</a></li></ul></nav>
+    <nav class="docs-toc" aria-label="On this page"><h2 class="docs-toc-h">On this page</h2><ul><li class="d2"><a href="#what-the-connector-does">What the connector does</a></li><li class="d3"><a href="#what-an-ai-app-can-ask-for">What an AI app can ask for</a></li><li class="d3"><a href="#let-claude-read-the-meeting-in-progress">Let Claude read the meeting in progress</a></li><li class="d3"><a href="#let-claude-draft-meeting-chat-messages">Let Claude draft meeting-chat messages</a></li><li class="d3"><a href="#what-an-ai-app-can-never-get">What an AI app can never get</a></li><li class="d3"><a href="#what-it-can-read-once-you-connect-it">What it can read once you connect it</a></li><li class="d2"><a href="#turn-it-on">Turn it on</a></li><li class="d2"><a href="#add-a9-voice-to-claude-desktop">Add A9 Voice to Claude Desktop</a></li><li class="d3"><a href="#what-the-extension-is">What the extension is</a></li><li class="d3"><a href="#save-the-extension-file">Save the extension file</a></li><li class="d3"><a href="#if-your-company-manages-claude">If your company manages Claude</a></li><li class="d3"><a href="#one-copy-only">One copy only</a></li><li class="d2"><a href="#other-ways-to-connect">Other ways to connect</a></li><li class="d3"><a href="#connect-claude-desktop">Connect Claude Desktop</a></li><li class="d3"><a href="#connect-chatgpt-desktop-or-another-app">Connect ChatGPT desktop or another app</a></li><li class="d2"><a href="#see-what-apps-asked">See what apps asked</a></li><li class="d2"><a href="#turn-it-off-or-remove-it">Turn it off or remove it</a></li><li class="d2"><a href="#if-something-goes-wrong">If something goes wrong</a></li><li class="d2"><a href="#related">Related</a></li></ul></nav>
   </main>
 </div>
 <footer class="sitefoot">

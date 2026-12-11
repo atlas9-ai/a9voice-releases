@@ -29,7 +29,7 @@ A9 Voice is for Windows 10 and 11 (64-bit). It has two parts:
 - **Uses your graphics card (new in 0.6, optional).** Any DirectX 12 card, any brand, can run the bigger Whisper models, much faster than the processor on a modern graphics card. If the card has a problem, A9 Voice finishes on the processor.
 - **Knows who's talking.** A live transcript with a chip per speaker. Tag a voice once and every line gets the name. Voice recognition is opt-in, and voiceprints stay on your PC.
 - **Search and Ask.** Press Ctrl+K to search every note; ask a question and get an answer with links to the exact moment.
-- **A connector for Claude and ChatGPT.** Let your AI assistant search and read your notes. Read only, and off until you turn it on.
+- **A connector for Claude and ChatGPT.** Let your AI assistant search and read your notes. It can’t change them or post anything, and is off until you turn it on.
 - **Summaries, templates and exports.** Your action items first. Export to Markdown, text, PDF, Word, HTML email or captions, with your logo if you like.
 - **Webhooks.** Send each finished note to n8n, Zapier, Make, Discord, Slack or Telegram.
 - **Plain files.** Every note is a folder of Markdown on your PC.

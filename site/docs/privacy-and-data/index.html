@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Reference</p>
       <h1>Privacy and data</h1>
       <p class="docs-lead">What leaves your PC and where it goes, how to keep everything on your PC, where your files live, how long they are kept and how to delete them.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.53</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.62</p>
       <p>A9 Voice keeps your data on your PC. It calls speech and language services with <strong>your own keys</strong>, and only the ones <strong>you</strong> set up. There is no A9 Voice server in between, no account and no sign-in. This page lists every place data can go. Where something is a promise about how the app is built rather than a setting you can change, it says so.</p>
 <h2 id="the-short-version">The short version<a class="anchor" href="#the-short-version" aria-label="Link to The short version">#</a></h2>
 <ul>
@@ -257,7 +257,7 @@
 <h2 id="the-connector-and-webhooks">The connector and webhooks<a class="anchor" href="#the-connector-and-webhooks" aria-label="Link to The connector and webhooks">#</a></h2>
 <p>Both let something outside A9 Voice receive your notes, and both are off until you set them up.</p>
 <ul>
-<li><strong>The connector for AI apps</strong> lets an AI app on this PC search and read your notes. It is read only. It can see titles, summaries, transcripts, typed notes, image captions and action items (and your dictation history if <strong>Search dictations too</strong> is on). It never gets audio, images or voiceprints. Each request is logged on the Connectors page. Claude Desktop can take it as a Claude extension (<strong>Add to Claude</strong>): a small program that starts A9 Voice&#39;s connector and holds no notes of its own, and A9 Voice does not touch Claude&#39;s files on that route. See <a href="/docs/connector/">Connector for AI apps</a>.</li>
+<li><strong>The connector for AI apps</strong> lets an AI app on this PC search and read your notes. It cannot change a note or post anything; while your notetaker bot is in a meeting it can leave a drafted chat message for you to post or discard. It can see titles, summaries, transcripts, typed notes, image captions and action items (and your dictation history if <strong>Search dictations too</strong> is on). It never gets audio, images or voiceprints. Each request is logged on the Connectors page. Claude Desktop can take it as a Claude extension (<strong>Add to Claude</strong>): a small program that starts A9 Voice&#39;s connector and holds no notes of its own, and A9 Voice does not touch Claude&#39;s files on that route. See <a href="/docs/connector/">Connector for AI apps</a>.</li>
 <li><strong>Webhooks</strong> send a note to an address you add, when it is ready. The receiver gets exactly the parts you ticked, nothing else. Audio, image files and voiceprints are never sent. Whoever can read that service can read what you send, so add only places you trust. See <a href="/docs/webhooks/">Webhooks</a>.</li>
 </ul>
 <h2 id="recording-consent">Recording consent<a class="anchor" href="#recording-consent" aria-label="Link to Recording consent">#</a></h2>

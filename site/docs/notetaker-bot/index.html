@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Notes</p>
       <h1>Notetaker bot (optional)</h1>
       <p class="docs-lead">Send a named bot into a Zoom, Teams or Google Meet call by its link, when you can't record on your own PC. It records the meeting at a service you choose, and the notes come back here like any other. It is off until you set it up, and it uses your own key.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.61</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.62</p>
       <p><strong>No bot by default. A bot only when you choose one.</strong> A9 Voice records meetings on your own PC, from your microphone and
 the sound your PC plays, and that stays the way to do it. A notetaker bot is the other way: a participant with a name
 that joins the meeting itself. Use it when you can&#39;t record on your PC, for example when you are on a phone, or for a
@@ -203,6 +203,27 @@ recording are kept.</p>
 same meeting (a Google Meet tab shows its code). When it is only the same app at the same time, A9 Voice says it is
 probably the same and asks, and a recording is never stopped on a guess. If a note turns out to hold two different
 meetings, <strong>Not the same meeting? Make its own note</strong> splits them.</p>
+<h2 id="message-the-meeting">Message the meeting<a class="anchor" href="#message-the-meeting" aria-label="Link to Message the meeting">#</a></h2>
+<p>While your bot is <strong>In the meeting</strong> or <strong>Recording</strong>, you can write in the meeting&#39;s chat through it, without being at
+the meeting window.</p>
+<ul>
+<li>Press <strong>Message the meeting</strong> on the bot&#39;s card on the <strong>Notes</strong> page, or in the bot&#39;s menu on the recording bar.</li>
+<li>The box says <strong>Posts as:</strong> and the bot&#39;s name, because that is the name everyone in the meeting sees. It counts the
+characters: Google Meet takes 500, Zoom and Teams 4,096.</li>
+<li>Type the message and press <strong>Post</strong>. It goes to everyone in the meeting.</li>
+</ul>
+<p><strong>Nothing is posted without your click on that exact text.</strong></p>
+<ul>
+<li><strong>From an Ask answer:</strong> in the Live window, an answer about the meeting has <strong>Post to meeting chat</strong>. It opens the same
+box with the answer in it, for you to shorten or change. It never posts by itself.</li>
+<li><strong>From Claude:</strong> a connected app can <a href="/docs/connector/#let-claude-draft-meeting-chat-messages">draft a message</a>, which
+waits under <strong>Ready to post</strong> on the card for you to <strong>Post</strong> or <strong>Discard</strong>. It cannot post.</li>
+</ul>
+<p>What you post is kept on the note at the time you sent it, marked <strong>Posted by you through the bot</strong>, and written into the
+note&#39;s transcript file.</p>
+<p>Messages can be posted in Zoom, Google Meet and Teams meetings. <strong>Teams channel meetings</strong> don&#39;t let a bot post, and the
+card says so. A meeting&#39;s host can also turn chat off, and then the service&#39;s refusal is shown. A9 Voice does not read the
+meeting chat: only what you post through the bot is on the note.</p>
 <h2 id="what-the-notes-page-shows">What the Notes page shows<a class="anchor" href="#what-the-notes-page-shows" aria-label="Link to What the Notes page shows">#</a></h2>
 <p>Each bot you send has a card at the top of <strong>Notes</strong>, in the service&#39;s own words:</p>
 <div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Card</th><th scope="col">Meaning</th></tr></thead><tbody>
@@ -271,7 +292,7 @@ recording in your account at the service.</li>
       <p class="docs-help">Something missing or wrong? <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>, or use <strong>Copy diagnostics</strong> in Settings › General when asking for help.</p>
       <nav class="docs-steps" aria-label="Previous and next page"><a class="docs-step prev" href="/docs/recording-a-meeting/"><span class="docs-step-l">Previous</span><span>Recording a meeting</span></a><a class="docs-step next" href="/docs/live-window/"><span class="docs-step-l">Next</span><span>Live window</span></a></nav>
     </article>
-    <nav class="docs-toc" aria-label="On this page"><h2 class="docs-toc-h">On this page</h2><ul><li class="d2"><a href="#before-you-send-one">Before you send one</a></li><li class="d2"><a href="#set-it-up">Set it up</a></li><li class="d2"><a href="#send-a-notetaker">Send a notetaker</a></li><li class="d3"><a href="#the-chat-notice">The chat notice</a></li><li class="d2"><a href="#bot-or-this-pc">Bot or this PC?</a></li><li class="d2"><a href="#what-the-notes-page-shows">What the Notes page shows</a></li><li class="d3"><a href="#when-it-didnt-record">When it didn't record</a></li><li class="d3"><a href="#if-the-notes-already-came-from-this-pc">If the notes already came from this PC</a></li><li class="d2"><a href="#after-the-meeting">After the meeting</a></li><li class="d2"><a href="#your-data">Your data</a></li><li class="d2"><a href="#if-something-goes-wrong">If something goes wrong</a></li><li class="d2"><a href="#related">Related</a></li></ul></nav>
+    <nav class="docs-toc" aria-label="On this page"><h2 class="docs-toc-h">On this page</h2><ul><li class="d2"><a href="#before-you-send-one">Before you send one</a></li><li class="d2"><a href="#set-it-up">Set it up</a></li><li class="d2"><a href="#send-a-notetaker">Send a notetaker</a></li><li class="d3"><a href="#the-chat-notice">The chat notice</a></li><li class="d2"><a href="#bot-or-this-pc">Bot or this PC?</a></li><li class="d2"><a href="#message-the-meeting">Message the meeting</a></li><li class="d2"><a href="#what-the-notes-page-shows">What the Notes page shows</a></li><li class="d3"><a href="#when-it-didnt-record">When it didn't record</a></li><li class="d3"><a href="#if-the-notes-already-came-from-this-pc">If the notes already came from this PC</a></li><li class="d2"><a href="#after-the-meeting">After the meeting</a></li><li class="d2"><a href="#your-data">Your data</a></li><li class="d2"><a href="#if-something-goes-wrong">If something goes wrong</a></li><li class="d2"><a href="#related">Related</a></li></ul></nav>
   </main>
 </div>
 <footer class="sitefoot">
