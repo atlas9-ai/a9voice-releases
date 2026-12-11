@@ -1,13 +1,13 @@
 {
-  "version": "1.0.63",
-  "notes": "- 1.0.61 and 1.0.62 didn't reach the Dev channel. This version brings their changes.\n- **Message the meeting** through your notetaker bot, and let Claude draft chat messages for you to review and post.\n- **Notetaker bot:** the status card now clears when a meeting ends or the bot can't record, and says why.",
-  "pub_date": "2026-12-11T02:35:02Z",
+  "version": "1.0.66",
+  "notes": "- **Notetaker bot:** no more extra \"Speaker N\" entries for screen-share sound or noise; only people who were in the meeting are listed.\n- Notes already saved are put right when you update. What no one said is labelled **Other audio**.",
+  "pub_date": "2026-12-11T13:53:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEYvSi9lSldwUFExQVpqc2xYN3JLeDVMYmxEZTFvc01kazFhc1JBWHZQZy9WVG93Y2Z5SGRCUTU2elV5WGJRdzdNKzNnUEhMUzBIOG9PbDYyYkxaM1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU2MTA1CWZpbGU6QTkgVm9pY2VfMS4wLjYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNjMKZ012MENvaU9CSVFwQTYwR1pZd0p1blNrODRhZDE5QXR4SkFEV2VoNGxCZkNGSWlXL1BqODkyR1dQK1RoWjJqSGlNd3lXTmlSM0U0WUxzQ3U2TEFNQnc9PQo=",
-      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.63/A9Voice_1.0.63_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEE5WmM2MlZoUEdZRDJEWkU3WnE2UXNNbWNYQWhUZW9aTUllZGQ5bmZuQXdWY3lxTHRkUyt5K1lGUWVUVFVlRE8yZEx1cmEzN1dwdGZxWXlYTGlZeXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2Nzg5CWZpbGU6QTkgVm9pY2VfMS4wLjY2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNjYKUnlzbFlZQnhGcWc0dmRMUHM3cDN5Z3lkQXRxZ0lUU05LNkloWHJzRVRxSkJuKzNOeHY1UVNmc1orM1B0Mk4vVHRTc0thWWhpK3JBWnk4RmhPbjBrRHc9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.66/A9Voice_1.0.66_x64-setup.exe"
     }
   },
-  "installer_sha256": "617d26e43a2573682f23e41e6e01a167422ea18b6c40cb0b1f75f8bed7d4df32",
-  "installer_size": 13812584
+  "installer_sha256": "9f46076ceaa4e6a17a889056a2aefe3d25fbee4113e42ac548ac7adb8f4a0282",
+  "installer_size": 13876120
 }
