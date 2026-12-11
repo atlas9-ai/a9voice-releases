@@ -1,0 +1,13 @@
+{
+  "version": "1.0.64",
+  "notes": "- New Setup page in Settings: see at a glance whether dictation, meetings and summaries are working, what each costs, and switch between the free setup and better meeting transcripts in one step.\n- The first-run setup now suggests Soniox for the best meeting notes.",
+  "pub_date": "2026-12-11T08:05:06Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEFCdHhneGhBMWs2d0J6NDlTak4vNUoxNm5uU25tWVFwWjFUSWNyVVdZUVVtNTROaDR5ajZGQ1oyN2t6T2pxV0ptVTMxNmswNkNJYTdaa2RSY2g0L0E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTc1OTEwCWZpbGU6QTkgVm9pY2VfMS4wLjY0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNjQKbmxyQlozZVBSamIzeXV6TXhNc1ZsTmtDUk01ajNsSlZZVmdTWXBlbytBdkxidzNpTEFCcTVUbHZ5dUlpb1NaRmc5azJ5TG5XUTFqSUVzOFpJeVJMQlE9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.64/A9Voice_1.0.64_x64-setup.exe"
+    }
+  },
+  "installer_sha256": "7ec9f17c06a5a9eb08967a37bd945dee0196d0bc7ccfffdb679af6fff63c9150",
+  "installer_size": 13830912
+}
