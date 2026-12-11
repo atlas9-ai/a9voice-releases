@@ -1,13 +1,13 @@
 {
-  "version": "1.0.60",
-  "notes": "- **Never pay twice for one meeting:** A9 Voice now asks when this PC and your notetaker bot are both in a meeting, and makes notes only once.\n- The recording bar and the Live window show your bot's state, with **Switch to the bot** and **Remove bot**. See [Bot or this PC?](/docs/notetaker-bot/#bot-or-this-pc).",
-  "pub_date": "2026-12-10T19:58:08Z",
+  "version": "1.0.63",
+  "notes": "- 1.0.61 and 1.0.62 didn't reach the Dev channel. This version brings their changes.\n- **Message the meeting** through your notetaker bot, and let Claude draft chat messages for you to review and post.\n- **Notetaker bot:** the status card now clears when a meeting ends or the bot can't record, and says why.",
+  "pub_date": "2026-12-11T02:35:02Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEhBUmZ6K0x3MUlTdDhiTEI5ZTlFMWJOZ3ZEWDgyczRuSnEwbGpBczFDNHpUVWdia1poaHVSUWwvelp1cUZIYThJRW1hTmVSTkZjK3NqaVJ2cVlTZUF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTMyMjcwCWZpbGU6QTkgVm9pY2VfMS4wLjYwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNjAKVUsrakFnNUhwLzdTL2JvMENVQUpTYUlMaHQvRk5KNUxibHB0SWJxWVIxd2prQWZ4TnNXYnYxOXFpOFFHUDUzTmdHQzFDOVJTa3cvSXdaVnJFVk1GQlE9PQo=",
-      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.60/A9Voice_1.0.60_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEYvSi9lSldwUFExQVpqc2xYN3JLeDVMYmxEZTFvc01kazFhc1JBWHZQZy9WVG93Y2Z5SGRCUTU2elV5WGJRdzdNKzNnUEhMUzBIOG9PbDYyYkxaM1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTU2MTA1CWZpbGU6QTkgVm9pY2VfMS4wLjYzX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNjMKZ012MENvaU9CSVFwQTYwR1pZd0p1blNrODRhZDE5QXR4SkFEV2VoNGxCZkNGSWlXL1BqODkyR1dQK1RoWjJqSGlNd3lXTmlSM0U0WUxzQ3U2TEFNQnc9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.63/A9Voice_1.0.63_x64-setup.exe"
     }
   },
-  "installer_sha256": "87177ec48a7fc28375e1b31da6ba4c93c72667d5d63e807b6546caa737788f2c",
-  "installer_size": 13776072
+  "installer_sha256": "617d26e43a2573682f23e41e6e01a167422ea18b6c40cb0b1f75f8bed7d4df32",
+  "installer_size": 13812584
 }
