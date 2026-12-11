@@ -1,13 +1,13 @@
 {
-  "version": "1.0.65",
-  "notes": "- **Notetaker bot:** participant names from Teams now read First Last and match people you already know.\n- Notes already saved with names the other way round are put right when you update. Names you typed stay.",
-  "pub_date": "2026-12-11T10:21:15Z",
+  "version": "1.0.66",
+  "notes": "- **Notetaker bot:** no more extra \"Speaker N\" entries for screen-share sound or noise; only people who were in the meeting are listed.\n- Notes already saved are put right when you update. What no one said is labelled **Other audio**.",
+  "pub_date": "2026-12-11T13:53:17Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEF3NVlRd1Y5Ri9RcnlydHUvamgzNjNLSlRvNW1xU3kxZ2Q5TDVNd0VGQ0lCOTJiZUlMNEVMVkhqcTNWY0xsd0NPbnpTMzlHeFNqK2xiQ3RRYjNIYkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTg0MDcxCWZpbGU6QTkgVm9pY2VfMS4wLjY1X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNjUKTVYwcUNOaWVjNklXYTlsamVBMGpzcno4ZU9Sa3E3Sk9NMVlnei9ER0IwdzNxcUNvQVlpVVdEQkdZMTI4cjhDRUdDeG83MVZXQk5oTmlrR2ZnanEyQ3c9PQo=",
-      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.65/A9Voice_1.0.65_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEE5WmM2MlZoUEdZRDJEWkU3WnE2UXNNbWNYQWhUZW9aTUllZGQ5bmZuQXdWY3lxTHRkUyt5K1lGUWVUVFVlRE8yZEx1cmEzN1dwdGZxWXlYTGlZeXcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTk2Nzg5CWZpbGU6QTkgVm9pY2VfMS4wLjY2X3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNjYKUnlzbFlZQnhGcWc0dmRMUHM3cDN5Z3lkQXRxZ0lUU05LNkloWHJzRVRxSkJuKzNOeHY1UVNmc1orM1B0Mk4vVHRTc0thWWhpK3JBWnk4RmhPbjBrRHc9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.66/A9Voice_1.0.66_x64-setup.exe"
     }
   },
-  "installer_sha256": "4eecdc2f5587ebec680bfa88ae10711bed9983fefad8b6023b828761146576d8",
-  "installer_size": 13854992
+  "installer_sha256": "9f46076ceaa4e6a17a889056a2aefe3d25fbee4113e42ac548ac7adb8f4a0282",
+  "installer_size": 13876120
 }
