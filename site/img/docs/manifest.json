@@ -611,6 +611,18 @@
   "w": 1032,
   "h": 760
  },
+ "setup-free": {
+  "w": 702,
+  "h": 575
+ },
+ "setup-needs": {
+  "w": 696,
+  "h": 337
+ },
+ "setup-preview": {
+  "w": 706,
+  "h": 298
+ },
  "speakers-on-this-pc-live": {
   "w": 760,
   "h": 600
