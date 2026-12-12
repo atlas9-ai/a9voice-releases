@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.63"
+      "softwareVersion": "1.0.66"
     }
   ]
 }
@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Reference</p>
       <h1>Privacy and data</h1>
       <p class="docs-lead">What leaves your PC and where it goes, how to keep everything on your PC, where your files live, how long they are kept and how to delete them.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.62</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.67</p>
       <p>A9 Voice keeps your data on your PC. It calls speech and language services with <strong>your own keys</strong>, and only the ones <strong>you</strong> set up. There is no A9 Voice server in between, no account and no sign-in. This page lists every place data can go. Where something is a promise about how the app is built rather than a setting you can change, it says so.</p>
 <h2 id="the-short-version">The short version<a class="anchor" href="#the-short-version" aria-label="Link to The short version">#</a></h2>
 <ul>
@@ -252,6 +252,7 @@
 <tr><td>Problem reports</td><td>180 days on our server. One that could not be sent is kept on your PC for up to 14 days, then dropped.</td></tr>
 <tr><td>Meeting-title log</td><td>The last 200 calls.</td></tr>
 </tbody></table></div>
+<p><strong>If your settings file can&#39;t be read</strong>, A9 Voice uses the last copy it saved, or the default settings if there is no usable copy, and deletes no audio at all until you have checked the two times above: it shows a notice with a <strong>Review</strong> button, and nothing is cleaned up, today or after a restart, until you press <strong>Keep these settings</strong>. It does the same on a new install that finds audio already in the Audio folder. The file it couldn&#39;t read is kept beside your settings as <code>settings.json.bad-</code> followed by a number (the five newest are kept). If only one setting in the file can&#39;t be read, that one goes back to its default and the rest stay as you set them.</p>
 <h2 id="exporting-and-importing-your-setup">Exporting and importing your setup<a class="anchor" href="#exporting-and-importing-your-setup" aria-label="Link to Exporting and importing your setup">#</a></h2>
 <p><strong>Export…</strong> in <strong>Settings › Account</strong> writes a zip with your settings, Dictionary, templates (with logos) and tag names. It does not contain API keys, webhook addresses or secrets, your license, this PC&#39;s install ID, your history or any audio. Two checkboxes add more, and you choose them each time: <strong>Include my notes</strong> (on by default) adds your notes&#39; summaries, transcripts and images and their details, never audio; <strong>Include learned voices</strong> (off by default) adds the voiceprints themselves, so keep that file private. The settings do contain folder paths, custom server addresses and your profile, so treat the file as personal. <strong>Import…</strong> reads such a zip and keeps what belongs to this PC (devices, folders, window places, setup and update state, and the voice-recognition switch). Keys are not carried over; add them again on the new PC. Notes are merged into the ones already there and nothing is deleted. To bring back notes without an export, see <a href="/docs/templates-and-export/#moving-your-notes-to-a-new-pc">Moving your notes to a new PC</a>.</p>
 <h2 id="the-connector-and-webhooks">The connector and webhooks<a class="anchor" href="#the-connector-and-webhooks" aria-label="Link to The connector and webhooks">#</a></h2>
@@ -323,7 +324,7 @@
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.63</a>
+        <a class="sf-ver" href="/changelog/">v1.0.66</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>
