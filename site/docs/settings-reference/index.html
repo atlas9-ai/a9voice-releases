@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.66"
+      "softwareVersion": "1.0.67"
     }
   ]
 }
@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Reference</p>
       <h1>Settings reference</h1>
       <p class="docs-lead">Every page in Settings and every option on it, in the order the app shows them, with what it does and what a new install starts with.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.67</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.68</p>
       <p>Open <strong>Settings</strong> at the bottom of the sidebar. The list on the left has four parts: <strong>Setup</strong>, <strong>Account</strong>, <strong>General</strong> and <strong>Privacy</strong> at the top, then <strong>Shared</strong>, <strong>Transcribe</strong> and <strong>Notes</strong>. In a narrow window the list turns into a drop-down called <strong>Settings page</strong>. The sidebar itself starts open at any window width; <strong>Shrink sidebar</strong> at its bottom shrinks it to icons, and A9 Voice remembers your choice.</p>
 <p>This page follows that list. Each option is one line: its name exactly as the app shows it, what it does, and its default for a <strong>new install</strong>. A copy that was updated from an older version keeps the choices it already had. Changes save as you make them; there is no Save button except where a page says so.</p>
 <p><figure class="shot"><img src="/img/docs/settings-reference-list-1x.webp" srcset="/img/docs/settings-reference-list-1x.webp 1x, /img/docs/settings-reference-list.webp 2x" width="190" height="760" alt="The Settings list: Account and General, then Shared, Transcribe and Notes." loading="lazy" decoding="async"><figcaption>The Settings list. The page you pick opens on the right.</figcaption></figure></p>
@@ -287,8 +287,9 @@ can leave a chat message under <strong>Ready to post</strong> for you to post or
 <li id="opt-let-tones-rewrite"><strong>Let tones rewrite:</strong> the first row of <strong>Tones</strong>. Off, every tone only tidies what you said. On, <strong>Formal</strong>, <strong>Casual</strong> and the tones you added may reword it to fit the app (tidy and complete in mail, short and relaxed in chat) while the meaning, numbers, names and dates stay; a rewrite that loses one is refused and History says <strong>Polish skipped</strong>. <strong>Light</strong> and <strong>Raw</strong> never rewrite. On for a new install; off for a copy that already had Enhance on, with one line (<strong>Turn on</strong>) offering it. The pill&#39;s tone reads <strong>Formal · polish</strong> while it is on.</li>
 <li id="opt-default-tone"><strong>Default tone:</strong> appears when Enhance is on. The tone every app gets that has none of its own: <strong>Raw</strong>, <strong>Light</strong> (the default for a new install), <strong>Casual</strong>, <strong>Formal</strong> or a tone you added. If you used a style and custom instructions before 1.0.44, they became your default tone, <strong>My style</strong>, and every app keeps it until you turn on the suggested tones.</li>
 <li id="opt-suggested-tones-for-mail-chat-and-terminals"><strong>Suggested tones for mail, chat and terminals:</strong> apps with no tone of their own start on the one that suits them: mail programs and sites <strong>Formal</strong>, chat programs and sites <strong>Casual</strong>, terminals, code editors and AI chat boxes <strong>Raw</strong>. On for a new install; off for a copy that already had Enhance on, so nothing there changes by itself.</li>
-<li id="opt-tone-for-each-app"><strong>Tone for each app:</strong> one row per app, the programs you dictated into in the last 30 days first. Pick a tone for an app, or <strong>Follow the table</strong> to take your pick away. For a browser the site in the tab decides (Gmail, Slack, ChatGPT and a few more); the window title is read on your PC for that and never saved or sent. <strong>Reset to the starting table</strong> removes your picks and turns the suggested tones on; <strong>Show all</strong> lists every app A9 Voice knows.</li>
-<li id="opt-your-tones"><strong>Your tones:</strong> a name, one of the three cleanups to start from (<strong>Light cleanup</strong>, <strong>Casual</strong> or <strong>Formal</strong>) and your own instructions, for example how to write a name or to keep sentences short. They cannot override the rules Enhance always follows. <strong>Edit</strong> and <strong>Delete</strong> change or remove one; an app that used a deleted tone follows the table again, and a deleted default becomes <strong>Light</strong>.</li>
+<li id="opt-tone-for-each-app"><strong>Tone for each app:</strong> one row per app or site, the ones you added first, then the programs you dictated into in the last 30 days. Pick a tone for an app, or <strong>Follow the table</strong> to take your pick away. For a browser the site in the tab decides; A9 Voice reads the host name from the address bar on your PC for that. <strong>Reset to the starting table</strong> removes your picks and turns the suggested tones on, and asks first if you added sites or apps; <strong>Show all</strong> lists every app and site.</li>
+<li id="opt-add-app-or-site"><strong>Add app or site:</strong> gives a program or a website its own tone. <strong>App:</strong> one of the programs with a window open now, or <strong>Browse…</strong> to an <code>.exe</code>. <strong>Site:</strong> an address, kept as the host name only; it covers subdomains, and the longer rule wins. Added sites have <strong>Edit</strong> and <strong>Delete</strong>, added apps <strong>Remove</strong>. See <a href="/docs/transcribe/#any-app-or-website">Any app or website</a>.</li>
+<li id="opt-your-tones"><strong>Your tones:</strong> a name, one of the three cleanups to start from (<strong>Light cleanup</strong>, <strong>Casual</strong> or <strong>Formal</strong>) and your own instructions, for example how to write a name or to keep sentences short. They cannot override the rules Enhance always follows. <strong>Edit</strong> and <strong>Delete</strong> change or remove one; an app that used a deleted tone follows the table again, a site rule that used it is removed, and a deleted default becomes <strong>Light</strong>.</li>
 <li id="opt-command-mode"><strong>Command Mode:</strong> select text, hold the key and say what to do with it; the answer replaces the selection in one paste, or is typed at the cursor when nothing is selected. Off for everyone until switched on, and it needs a language model. See <a href="/docs/transcribe/#command-mode">Command Mode</a>.</li>
 <li id="opt-command-mode-key"><strong>Command Mode key:</strong> appears when it is on. Hold it, say the instruction, let go. Default <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Space</kbd>. If another app has it, the row says so in amber. Esc cancels before the paste.</li>
 <li id="opt-command-mode-model"><strong>Command Mode model:</strong> the language model for it. <strong>Same as Enhance</strong> is the default; <strong>Change</strong> opens the searchable list.</li>
@@ -481,7 +482,7 @@ can leave a chat message under <strong>Ready to post</strong> for you to post or
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.66</a>
+        <a class="sf-ver" href="/changelog/">v1.0.67</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>
