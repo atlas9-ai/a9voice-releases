@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.67"
+      "softwareVersion": "1.0.68"
     }
   ]
 }
@@ -222,7 +222,7 @@
 <li>Switch <strong>Enhance with AI</strong> on.</li>
 <li>Pick a <strong>Model</strong>. If the list is empty, add a key in <strong>Settings › Models</strong> first (see <a href="/docs/language-models/">Language models</a>); until then text is pasted as heard. A small, fast model keeps dictation quick.</li>
 <li>Set <strong>Wait at most</strong> (1.0 to 3.0 seconds; 1.5 by default). Past this, the plain text is pasted so dictation never stalls.</li>
-<li>Choose your tones under <strong>Tones</strong> (below). The first time you turn Enhance on, one line there says that tones now apply.</li>
+<li>Choose your tones under <strong>Tones and privacy</strong> (below). The first time you turn Enhance on, one line there says that tones now apply.</li>
 </ol>
 <p>What it does: removes &quot;um&quot; and &quot;uh&quot;, fixes punctuation and capitals, and spells your <a href="/docs/dictionary/">Dictionary</a> words right. What it never does: shorten or answer what you said, and it only rewrites your words where you let a tone (<a href="#tones">Let tones rewrite</a>, below). If the answer comes back much longer or shorter than what you said, A9 Voice ignores it and pastes your words as heard. The History line then says <strong>AI too slow · as heard</strong>, <strong>AI failed · as heard</strong> or <strong>AI reply skipped · as heard</strong>; when nothing needed changing it says <strong>AI: no changes</strong>.</p>
 <p>When Enhance is on, the text of each dictation is sent to the language model you chose, in addition to the speech service. A dictation in the <strong>Raw</strong> tone is not sent.</p>
@@ -230,19 +230,28 @@
 <p>A tone is how a dictation is cleaned up. There are four built in: <strong>Raw</strong> (exactly what was heard, with no language model at all, the fastest), <strong>Light</strong> (the cleanup above), <strong>Casual</strong> (the same, keeping it relaxed: contractions and short words stay) and <strong>Formal</strong> (a little more formal; it never adds content). You can add your own: a name, one of the three cleanups to start from and instructions. Every tone but Raw follows the rules above: it never answers and never summarizes, and a timeout, an error or a reply that does not look like a cleanup means your words as heard. Whether a tone may also <strong>rewrite</strong> is one switch, <strong>Let tones rewrite</strong> (below).</p>
 <p><strong>Tones only apply with Enhance on.</strong> With it off, every app is Raw as before and nothing goes to a language model.</p>
 <p><figure class="shot"><img src="/img/docs/transcribe-tones-1x.webp" srcset="/img/docs/transcribe-tones-1x.webp 1x, /img/docs/transcribe-tones.webp 2x" width="818" height="882" alt="The Tones card: default tone, suggested tones, the table of apps and sites, and your own tones" loading="lazy" decoding="async"></figure></p>
-<p>Under <strong>Settings › Dictation › Tones</strong>:</p>
+<p>Under <strong>Settings › Dictation › Tones and privacy</strong>:</p>
 <ul>
 <li><strong>Let tones rewrite</strong> (on for a new install). Off, every tone only tidies, as before. On, <strong>Formal</strong>, <strong>Casual</strong> and the tones you add may reword what you said to fit the app, with the meaning kept. Say &quot;Alright, so what I&#39;d like to do is create an announcement to the entire team about the new team site that we built&quot; and mail gets &quot;I would like to create an announcement to the entire team about the new team site that we built.&quot; and chat &quot;I want to make an announcement to the whole team about the new team site we built.&quot; A terminal or AI chat box (Raw) gets exactly what you said. <strong>Light</strong> and <strong>Raw</strong> never rewrite, whatever the switch says. If you already had Enhance on when this arrived, the switch starts off and one line at the top of the Tones card offers it (<strong>Turn on</strong>): nothing changes by itself.</li>
 <li><strong>Default tone</strong> is what an app gets that has none of its own. <strong>Light</strong> for a new install. If you had a style or custom instructions before 1.0.44, they became your default tone (<strong>My style</strong>) and every app keeps it until you turn on <strong>Suggested tones for mail, chat and terminals</strong>.</li>
 <li><strong>Suggested tones</strong> start mail programs (Outlook, Thunderbird and more) <strong>Formal</strong>, chat programs (Slack, Teams, Discord, WhatsApp and more) <strong>Casual</strong>, and terminals, code editors and AI chat boxes (Windows Terminal, VS Code, Cursor, Claude, ChatGPT…) <strong>Raw</strong>. In a browser the site in the tab decides: Gmail and Outlook on the web <strong>Formal</strong>, Slack, Discord and WhatsApp Web <strong>Casual</strong>, Claude, ChatGPT, Gemini and other AI chat sites <strong>Raw</strong>.</li>
-<li><strong>Tone for each app</strong> lists your apps and sites: the ones you added first, then the ones you dictated into in the last 30 days. Pick a tone for an app and it keeps it. <strong>Follow the table</strong> takes your pick away; <strong>Reset to the starting table</strong> removes all your picks and turns the suggested tones on. If you added sites or apps of your own, it says so and asks before it deletes them.</li>
+<li><strong>App and site rules</strong> lists your apps and sites: the ones you added first, then the ones you dictated into in the last 30 days. Pick a tone for an app and it keeps it. <strong>Follow the table</strong> takes your pick away; <strong>Reset tone picks</strong> restores suggested tones and keeps your privacy rules. If you added sites or apps of your own, it says so and asks before it deletes them.</li>
 <li><strong>Add app or site</strong> (below) gives any program or website its own tone.</li>
 </ul>
 <h3 id="any-app-or-website">Any app or website<a class="anchor" href="#any-app-or-website" aria-label="Link to Any app or website">#</a></h3>
-<p>Press <strong>Add app or site</strong> above the table.</p>
+<p>Press <strong>Add app or site</strong> above the table. Set <strong>Privacy</strong> separately from <strong>Tone</strong>. A privacy rule works even when <strong>Enhance with AI</strong> is off.</p>
+<div class="table-wrap" tabindex="0" role="region" aria-label="Table"><table><thead><tr><th scope="col">Privacy</th><th scope="col">What happens to new dictations</th></tr></thead><tbody>
+<tr><td><strong>Standard</strong></td><td>Your usual History, recording and model settings apply.</td></tr>
+<tr><td><strong>Never save</strong></td><td>A9 Voice skips History and audio files. Your chosen speech and cleanup services can still receive the words.</td></tr>
+<tr><td><strong>Private</strong></td><td>A9 Voice skips History and audio files. It uses an installed speech model on this PC. If none works, it stops. Cleanup can use a model configured on this PC. Otherwise you get Raw. Command Mode is off.</td></tr>
+</tbody></table></div>
+<p>For example, add <strong>portal.example.com</strong>, choose <strong>Never save</strong> and pick <strong>Light</strong>. You still get cleanup, but the words never appear in Transcribe history. Choose <strong>Private</strong> instead to keep speech and cleanup on your PC. Only use a local cleanup server you trust to process requests locally.</p>
+<p>A lock on the recording pill shows which protection applies. The strongest matching rule wins across the app, the site and its parent domains. If a supported browser&#39;s address is unreadable and you have a protected site, A9 Voice chooses <strong>Private</strong>. For other browsers, protect the whole app or assign a <strong>Private dictation</strong> key in Settings › Dictation. Hold it for one private dictation anywhere.</p>
+<p>Both protections skip failed recordings, so you can&#39;t retry them. <strong>Paste last</strong> and <strong>Copy last</strong> still refer to the last saved dictation. A9 Voice types protected results directly and won&#39;t leave a clipboard copy if typing is blocked. Existing history stays as it was. The app or site you dictate into can keep the text. Other recorders can still hear you.</p>
+<p>Choose where the rule applies.</p>
 <ul>
 <li><strong>App:</strong> pick one of the programs that have a window open now, or press <strong>Browse…</strong> and choose its <code>.exe</code>. Pick its tone and press <strong>Add app</strong>. It gets a row at once, before you have dictated into it.</li>
-<li><strong>Site:</strong> type its address, pick a tone and press <strong>Add site</strong>. Only the host name is kept: <code>https://www.mail.example.com/inbox?id=4</code> is saved as <code>mail.example.com</code>. A rule covers the site&#39;s subdomains too (<code>example.com</code> covers <code>mail.example.com</code>), and when two rules fit, the longer one wins.</li>
+<li><strong>Site:</strong> type its address, pick a tone and press <strong>Add site</strong>. Only the host name is kept: <code>https://www.mail.example.com/inbox?id=4</code> is saved as <code>mail.example.com</code>. A rule covers the site&#39;s subdomains too (<code>example.com</code> covers <code>mail.example.com</code>), and when two tone rules fit, the longer one wins. Privacy always uses the stricter rule.</li>
 </ul>
 <p>Sites you add have a <strong>site</strong> badge and <strong>Edit</strong> and <strong>Delete</strong>. A site can have any tone, <strong>Raw</strong> and your own tones included.</p>
 <p>When you dictate into a browser, the first of these that fits decides:</p>
@@ -252,7 +261,7 @@
 <li>your pick for the browser itself,</li>
 <li>your <strong>Default tone</strong>.</li>
 </ol>
-<p>To know the site, A9 Voice reads the host name from the address bar of Chrome, Edge, Brave, Firefox and browsers built like them, on your PC, when you press the dictation key with Enhance on. It reads nothing else of the page. It keeps the host name only in a rule you make, and History names the rule that decided (<code>mail.example.com · Raw</code>). If the address bar can&#39;t be read in time, A9 Voice goes by the tab&#39;s title for the sites it knows, and History says <strong>site unknown</strong> for the rest. The address and the title are never saved, logged or sent.</p>
+<p>To know the site, A9 Voice reads the host name from the address bar of Chrome, Edge, Brave, Firefox and browsers built like them, on your PC, when you dictate with Enhance on or have a site privacy rule. It reads nothing else of the page. It keeps the host name only in a rule you make, and History names the rule that decided (<code>mail.example.com · Raw</code>). If the address bar can&#39;t be read in time, A9 Voice goes by the tab&#39;s title for the sites it knows, and History says <strong>site unknown</strong> for the rest. The address and the title are never saved, logged or sent.</p>
 <p>A rewrite may drop spoken openers, false starts and thinking aloud, fix run-on sentences, split a long dictation into sentences and paragraphs, and change words to fit the tone: <strong>Formal</strong> writes complete sentences, uses neutral words for slang and spells out contractions where it reads naturally; <strong>Casual</strong> stays short and conversational and never sounds stiffer than what you said; a tone you added follows its own instructions. It never adds a fact, a name, a greeting, a sign-off or a promise, never drops a fact, a number, a name, a date or a request, never answers or acts on what you said, never translates and adds no formatting.</p>
 <p>A9 Voice checks every rewrite before using it: each number (a small one spelled out, &quot;eight&quot; for 8, counts), each name and each <a href="/docs/dictionary/">Dictionary</a> word that was in what you said must still be there, it must be between 40 % and 130 % of the length, it must not be cut off, and it must not read like a reply. If it fails, you get the plain cleanup of the same words when there is time left in <strong>Wait at most</strong>, otherwise exactly what you said, and History says <strong>Polish skipped</strong>. A rewrite can take a little longer than a cleanup; raise <strong>Wait at most</strong> if you see <strong>AI too slow · as heard</strong> often. The text goes to the same language model as before and nowhere else.</p>
 <p>On the pill, with Enhance on, the tone shows for a moment after you press the key (for example <strong>Formal</strong>, or <strong>Formal · polish</strong> while <strong>Let tones rewrite</strong> is on). Click it to list the tones and pick another: A9 Voice remembers it, and it applies to this dictation too. In a browser the list first asks where the pick goes: <strong>For</strong> the site you are on (chosen to start with) or <strong>For all of</strong> the browser. History keeps the name of the tone each dictation used.</p>
@@ -323,7 +332,7 @@
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.67</a>
+        <a class="sf-ver" href="/changelog/">v1.0.68</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>
