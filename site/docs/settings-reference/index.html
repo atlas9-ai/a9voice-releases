@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.69"
+      "softwareVersion": "1.0.70"
     }
   ]
 }
@@ -233,8 +233,8 @@
 <li id="opt-use-graphics-card"><strong>Use graphics card:</strong> lets the Whisper models that support it run on a DirectX 12 graphics card. On for a new install, and it does nothing on a PC without a supported card. The line under it names the card and its memory, or says why none can be used. Integrated graphics have only memory they borrow from the PC, so the line says &quot;shared memory&quot; and models that need a graphics card do not run on it.</li>
 <li id="opt-graphics-card"><strong>Graphics card:</strong> appears only when the PC has more than one usable card. Models run on the one you pick; the best one is the default.</li>
 <li id="opt-graphics-card-support"><strong>Graphics-card support:</strong> a one-time download of about 25 MB that lets models use the card. It is checked before use. <strong>Download</strong>, <strong>Cancel</strong> and <strong>Remove</strong> manage it.</li>
-<li id="opt-graphics-card-paused-after-a-bad-result"><strong>Graphics card paused after a bad result</strong> (or <strong>after an error</strong>): appears while the card is paused, with the time it is tried again. The processor does the work until then. A single answer that does not pass A9 Voice&#39;s checks is only done again on the processor; the card is paused after 3 such answers in a row, 6 within 10 minutes, or any other card error. See <a href="/docs/speech-models/#when-the-card-fails">When the card fails</a>.</li>
-<li id="opt-try-now"><strong>Try now:</strong> tries a paused card at once with a short built-in clip.</li>
+<li id="opt-graphics-card-unavailable-used-the-processor"><strong>Graphics card unavailable, used the processor:</strong> a notice row that appears after the card had a problem. The job finished on the processor. Turn <strong>Use graphics card</strong> off and on to try the card again.</li>
+<li id="opt-graphics-card-gave-a-bad-result-used-the-processor"><strong>Graphics card gave a bad result, used the processor:</strong> the same kind of notice, for a card that answered with text that did not pass A9 Voice&#39;s checks. The text from the card is thrown away, the processor does the job again, and only that result is used.</li>
 <li id="opt-english-only"><strong>English only:</strong> models that run on this PC and only understand English: Parakeet V2, Whisper Small, Base and Tiny (English).</li>
 <li id="opt-multilingual"><strong>Multilingual:</strong> models that run on this PC and understand many languages: Parakeet V3 and Whisper Tiny, Base and Small, plus Medium, Large v3 and Large v3 Turbo, which run on a graphics card.</li>
 <li id="opt-model-tags"><strong>Model tags:</strong> a model that cannot run here says why on its tile: &quot;Needs a graphics card&quot;, &quot;Needs Use graphics card&quot;, &quot;Needs&quot; and the amount of graphics memory it wants, &quot;Needs its own memory&quot; (integrated graphics), or &quot;Graphics card unavailable&quot;.</li>
@@ -485,7 +485,7 @@ can leave a chat message under <strong>Ready to post</strong> for you to post or
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.69</a>
+        <a class="sf-ver" href="/changelog/">v1.0.70</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>
