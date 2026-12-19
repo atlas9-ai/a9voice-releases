@@ -84,7 +84,7 @@
           "priceCurrency": "USD"
         }
       ],
-      "softwareVersion": "1.0.68"
+      "softwareVersion": "1.0.69"
     }
   ]
 }
@@ -134,7 +134,7 @@
       <p class="docs-crumb"><a href="/docs/">Manual</a> · Speech and AI</p>
       <h1>Models</h1>
       <p class="docs-lead">One page for every model A9 Voice uses, organized by job: dictation, meeting notes, summaries, Ask and Enhance.</p>
-      <p class="docs-updated">Last updated for A9 Voice 1.0.59</p>
+      <p class="docs-updated">Last updated for A9 Voice 1.0.70</p>
       <p>People think in jobs, not in engines. <strong>Settings › Models</strong> starts with what each job uses and a <strong>Change</strong> button for each, and keeps the keys and downloads underneath.</p>
 <p><figure class="shot"><img src="/img/docs/models-jobs-1x.webp" srcset="/img/docs/models-jobs-1x.webp 1x, /img/docs/models-jobs.webp 2x" width="806" height="1075" alt="Settings, Models: a row per job, each with its model and a blue Change button." loading="lazy" decoding="async"><figcaption>What each job uses. Change opens the right list.</figcaption></figure></p>
 <h2 id="what-each-job-uses">What each job uses<a class="anchor" href="#what-each-job-uses" aria-label="Link to What each job uses">#</a></h2>
@@ -143,6 +143,7 @@
 <tr><td><strong>Dictation</strong></td><td>Speech-to-text for typing with your voice. Speed matters most.</td><td>speech services and models on this PC</td></tr>
 <tr><td><strong>Fallback for dictation</strong></td><td>Tried once if the dictation model fails, is rate-limited or takes too long.</td><td>the same list, or none</td></tr>
 <tr><td><strong>Live transcript</strong> (during the call)</td><td>A draft you can read and name speakers in while the meeting goes on. Not the finished transcript: see <a href="#two-passes">Two passes</a>.</td><td>the live sources that are set up (a service whose key is saved, or a model on this PC that keeps up), the same list as <strong>Settings › Notes › Live window › Live transcript by</strong></td></tr>
+<tr><td><strong>Fallback for live transcript</strong></td><td>Takes over if the model on this PC falls behind during a meeting. Shown under Live transcript when that is written on this PC. See <a href="/docs/live-window/#if-it-falls-behind">If it falls behind</a>.</td><td><strong>Automatic</strong> (it names the model it would use), a model on this PC that keeps up on the processor, or <strong>None</strong></td></tr>
 <tr><td><strong>Meeting notes</strong> (after the call)</td><td>Speech-to-text for recordings. Telling speakers apart matters most.</td><td>speech services and models on this PC</td></tr>
 <tr><td><strong>Summaries</strong></td><td>The language model that writes titles, summaries and tags.</td><td>every language model you have a key for</td></tr>
 <tr><td><strong>Notetaker bot</strong> (optional)</td><td>Sends a named bot into a Zoom, Teams or Google Meet call by its link. None until you set up a service and a key. The audio is written up by your Meeting notes model. See <a href="/docs/notetaker-bot/">Notetaker bot</a>.</td><td>None, or Recall.ai</td></tr>
@@ -240,7 +241,7 @@ After the chip, a short note in grey, such as <strong>Fast after the call</stron
         <a href="/guides/voice-typing-windows/">Guides</a>
         <a href="/about">About</a>
         <a href="/changelog/">Changelog</a>
-        <a class="sf-ver" href="/changelog/">v1.0.68</a>
+        <a class="sf-ver" href="/changelog/">v1.0.69</a>
         <a href="/docs/privacy-and-data/">Privacy</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/blob/main/LICENSE">License</a>
         <a href="https://github.com/atlas9-ai/a9voice-releases/issues/new/choose">Report an issue</a>
