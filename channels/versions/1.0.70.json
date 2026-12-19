@@ -1,0 +1,13 @@
+{
+  "version": "1.0.70",
+  "notes": "- If the live transcript on this PC falls behind, it now switches to a faster model by itself and says so. You can pick that model in Settings › Models.\n- The Live window shows how far behind the transcript is while it is 30 seconds or more, and a connected app such as Claude is told too.",
+  "pub_date": "2026-12-19T02:23:26Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEgrZWEvbExxTnZkRXlWOUFvc1RyWThEU05NemNwWitUclUzYmhla1M5bEpJZjRhY3VLdk1RdjVkZnNPVWxFNFFURFhzV290Yy9JbllqTk5WL2FLV1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjQ2NjE5CWZpbGU6QTkgVm9pY2VfMS4wLjcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNzAKc0ZMbHZoZzlRYkh0SThiNkxSemJlejVGbHBXc3pwN0hvRTFEclpSdlRRYlQxZXRRa1NaelVIYkR3WEdVeDRoMVVzeE9PWFd5Uk9xMTF6clEvVlc2QWc9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.70/A9Voice_1.0.70_x64-setup.exe"
+    }
+  },
+  "installer_sha256": "485c57ca0aab01b21bb30476c46030390c44abecce921650fadcd6f47a908bb8",
+  "installer_size": 14057328
+}
