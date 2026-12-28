@@ -1,13 +1,13 @@
 {
-  "version": "1.0.71",
-  "notes": "- You can pick a speech service, with its price, to take over the live transcript if the model on this PC falls behind.",
-  "pub_date": "2026-12-19T16:36:07Z",
+  "version": "1.0.72",
+  "notes": "- One bad answer from the graphics card no longer turns it off until you restart A9 Voice: that piece is done again on the processor and the card stays in use.\n- If the card keeps giving bad answers it is paused, then tried again by itself, at the start of each recording, or with **Try now** in Settings › Models.",
+  "pub_date": "2026-12-28T14:24:44Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcEhuQmJmWnplcENSRXlTZUJRYllIZFNWVWlXNFR0cUJhVjc3U1BtclBSV3N2SEN5N2NOVXNrQ2s5WG5MMjBNdDlVUnd1UlcwSHhibTVrUnBhTkpidGdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk3Nzk5CWZpbGU6QTkgVm9pY2VfMS4wLjcxX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNzEKUml2TTljQkt3RnBWNUMxRENDa1RwT0xPOHI3SFVPS3JqRUhkOXpOc1JZMW15Y2NaeENJZ2syOVc4dHB0MHhKckxTSC9EeEZadkdGVkM0cFZHMlQ4Qnc9PQo=",
-      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.71/A9Voice_1.0.71_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRSDhlVko1ZGhMcE1pTGVLa1VmMDNQM21yb3U1QWszQUF6MzhsanJVWnZ3WHhVekl3czMwb3U2ZFIwd1B5WEgzMVJqSVJWQmFhODk3djh0MEFDSTh0SUJqT3UxVjNZdUE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDY3NDkzCWZpbGU6QTkgVm9pY2VfMS4wLjcyX3g2NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNzIKdUpqcnFuOTgrd1BMdE1UWGN5cUZOLzVMbnBxUkhGTHBoVUVOcnNqclIzY2t1WUtCTTUxamo2VGRkQWwzOHRwMTFkZU8wd2VmOVozRGtYTlg3eCtxQXc9PQo=",
+      "url": "https://github.com/atlas9-ai/a9voice-releases/releases/download/v1.0.72/A9Voice_1.0.72_x64-setup.exe"
     }
   },
-  "installer_sha256": "ade59af668fe7ac915defee3c40e64fbc1ba670eed19ce6e8458057c97d83fcc",
-  "installer_size": 14061416
+  "installer_sha256": "3f8c6f0d3a7d54a595056eb1dfce315d94be363cf3af2b8e44ff80785c33386f",
+  "installer_size": 14031016
 }
